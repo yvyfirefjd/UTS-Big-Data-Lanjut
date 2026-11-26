@@ -1,0 +1,12 @@
+data/raw/*.jsonl
+data/processed/checkpoint/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+data/raw/*.jsonl
+data/processed/checkpoint/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

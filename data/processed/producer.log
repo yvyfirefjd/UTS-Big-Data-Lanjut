@@ -1,0 +1,1384 @@
+2026-11-24 14:11:29,904 Attempting bootstrap to bootstrap-0 at 192.168.100.244:9092 (rack None)
+2026-11-24 14:11:29,904 Initializing connection for node_id bootstrap-0 at 192.168.100.244:9092 (rack=None)
+2026-11-24 14:11:29,905 <KafkaTCPTransport [192.168.100.244:9092<-49341]>: connected to <socket.socket fd=720, family=2, type=1, proto=0, laddr=('192.168.100.244', 49341), raddr=('192.168.100.244', 9092)>
+2026-11-24 14:11:29,910 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-49341] broker_version=unknown (initializing)>: Broker version identified as 4.3
+2026-11-24 14:11:29,910 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-49341] broker_version=(4, 3) (connected)>: Connected
+2026-11-24 14:11:29,917 Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-24 14:11:29,918 Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-24 14:11:29,918 Closing bootstrap connection bootstrap-0
+2026-11-24 14:11:29,918 <KafkaTCPTransport [192.168.100.244:9092<-49341]>: Closing transport
+2026-11-24 14:11:29,918 <KafkaConnection node_id=bootstrap-0 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-24 14:11:29,918 Starting metadata refresh loop
+2026-11-24 14:11:29,918 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-11-24 14:11:29,919 ProducerId set to -1 with epoch -1
+2026-11-24 14:11:29,919 Initializing connection for node_id 1 at 192.168.100.244:9092 (rack=None)
+2026-11-24 14:11:29,944 <KafkaTCPTransport [192.168.100.244:9092<-49342]>: connected to <socket.socket fd=796, family=2, type=1, proto=0, laddr=('192.168.100.244', 49342), raddr=('192.168.100.244', 9092)>
+2026-11-24 14:11:29,952 <KafkaConnection node_id=1 host=[192.168.100.244:9092<-49342] broker_version=(4, 3) (connected)>: Connected
+2026-11-24 14:11:30,066 ProducerId set to 0 with epoch 0
+2026-11-24 14:11:31,243 terhubung ke EventStreams (resume=False)
+2026-11-24 14:11:31,380 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-24 14:11:39,952 terkirim=256  laju=25.5 pesan/dtk  rata2=25.5  bad=0
+2026-11-24 14:11:50,210 terkirim=589  laju=32.5 pesan/dtk  rata2=29.0  bad=0
+2026-11-24 14:12:00,332 terkirim=900  laju=30.7 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 14:12:18,712 Attempting bootstrap to bootstrap-0 at 192.168.100.244:9092 (rack None)
+2026-11-24 14:12:18,712 Initializing connection for node_id bootstrap-0 at 192.168.100.244:9092 (rack=None)
+2026-11-24 14:12:18,714 <KafkaTCPTransport [192.168.100.244:9092<-49512]>: connected to <socket.socket fd=668, family=2, type=1, proto=0, laddr=('192.168.100.244', 49512), raddr=('192.168.100.244', 9092)>
+2026-11-24 14:12:18,717 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-49512] broker_version=unknown (initializing)>: Broker version identified as 4.3
+2026-11-24 14:12:18,717 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-49512] broker_version=(4, 3) (connected)>: Connected
+2026-11-24 14:12:18,723 Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-24 14:12:18,724 Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-24 14:12:18,724 Closing bootstrap connection bootstrap-0
+2026-11-24 14:12:18,724 <KafkaTCPTransport [192.168.100.244:9092<-49512]>: Closing transport
+2026-11-24 14:12:18,724 <KafkaConnection node_id=bootstrap-0 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-24 14:12:18,724 Starting metadata refresh loop
+2026-11-24 14:12:18,724 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-11-24 14:12:18,725 ProducerId set to -1 with epoch -1
+2026-11-24 14:12:18,726 Initializing connection for node_id 1 at 192.168.100.244:9092 (rack=None)
+2026-11-24 14:12:18,730 <KafkaTCPTransport [192.168.100.244:9092<-49513]>: connected to <socket.socket fd=684, family=2, type=1, proto=0, laddr=('192.168.100.244', 49513), raddr=('192.168.100.244', 9092)>
+2026-11-24 14:12:18,738 <KafkaConnection node_id=1 host=[192.168.100.244:9092<-49513] broker_version=(4, 3) (connected)>: Connected
+2026-11-24 14:12:18,741 ProducerId set to 1 with epoch 0
+2026-11-24 14:12:19,815 terhubung ke EventStreams (resume=False)
+2026-11-24 14:12:19,824 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-24 14:12:28,803 terkirim=342  laju=33.9 pesan/dtk  rata2=33.9  bad=0
+2026-11-24 14:12:38,875 terkirim=700  laju=35.5 pesan/dtk  rata2=34.7  bad=0
+2026-11-24 14:12:49,050 terkirim=1097  laju=39.0 pesan/dtk  rata2=36.2  bad=0
+2026-11-24 14:12:59,172 terkirim=1458  laju=35.7 pesan/dtk  rata2=36.0  bad=0
+2026-11-24 14:13:09,219 terkirim=1836  laju=37.6 pesan/dtk  rata2=36.4  bad=0
+2026-11-24 14:13:19,499 terkirim=2191  laju=34.5 pesan/dtk  rata2=36.1  bad=0
+2026-11-24 14:13:29,645 terkirim=2532  laju=33.6 pesan/dtk  rata2=35.7  bad=0
+2026-11-24 14:13:39,645 terkirim=2974  laju=44.2 pesan/dtk  rata2=36.8  bad=0
+2026-11-24 14:13:49,794 terkirim=3405  laju=42.5 pesan/dtk  rata2=37.4  bad=0
+2026-11-24 14:13:59,795 terkirim=3892  laju=48.7 pesan/dtk  rata2=38.5  bad=0
+2026-11-24 14:14:09,876 terkirim=4347  laju=45.1 pesan/dtk  rata2=39.1  bad=0
+2026-11-24 14:14:20,102 terkirim=4819  laju=46.2 pesan/dtk  rata2=39.7  bad=0
+2026-11-24 14:14:30,203 terkirim=5297  laju=47.3 pesan/dtk  rata2=40.3  bad=0
+2026-11-24 14:14:40,204 terkirim=5752  laju=45.5 pesan/dtk  rata2=40.7  bad=0
+2026-11-24 14:14:50,683 terkirim=6215  laju=44.2 pesan/dtk  rata2=40.9  bad=0
+2026-11-24 14:15:00,683 terkirim=6657  laju=44.2 pesan/dtk  rata2=41.1  bad=0
+2026-11-24 14:15:10,880 terkirim=7126  laju=46.0 pesan/dtk  rata2=41.4  bad=0
+2026-11-24 14:15:20,889 terkirim=7668  laju=54.1 pesan/dtk  rata2=42.1  bad=0
+2026-11-24 14:15:30,989 terkirim=8087  laju=41.5 pesan/dtk  rata2=42.1  bad=0
+2026-11-24 14:15:41,001 terkirim=8408  laju=32.1 pesan/dtk  rata2=41.6  bad=0
+2026-11-24 14:15:51,023 terkirim=8716  laju=30.7 pesan/dtk  rata2=41.1  bad=0
+2026-11-24 14:16:01,033 terkirim=9120  laju=40.4 pesan/dtk  rata2=41.0  bad=0
+2026-11-24 14:16:11,332 terkirim=9444  laju=31.5 pesan/dtk  rata2=40.6  bad=0
+2026-11-24 14:16:21,906 terkirim=9762  laju=30.1 pesan/dtk  rata2=40.1  bad=0
+2026-11-24 14:16:32,098 terkirim=10087  laju=31.9 pesan/dtk  rata2=39.8  bad=0
+2026-11-24 14:16:42,119 terkirim=10537  laju=44.9 pesan/dtk  rata2=40.0  bad=0
+2026-11-24 14:16:52,121 terkirim=11018  laju=48.1 pesan/dtk  rata2=40.3  bad=0
+2026-11-24 14:17:02,337 terkirim=11428  laju=40.1 pesan/dtk  rata2=40.3  bad=0
+2026-11-24 14:17:12,391 terkirim=11833  laju=40.3 pesan/dtk  rata2=40.3  bad=0
+2026-11-24 14:17:19,839 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-24 14:17:22,541 terkirim=12304  laju=46.4 pesan/dtk  rata2=40.5  bad=0
+2026-11-24 14:17:32,705 terkirim=12737  laju=42.6 pesan/dtk  rata2=40.6  bad=0
+2026-11-24 14:17:42,988 terkirim=13165  laju=41.6 pesan/dtk  rata2=40.6  bad=0
+2026-11-24 14:17:52,993 terkirim=13659  laju=49.4 pesan/dtk  rata2=40.9  bad=0
+2026-11-24 14:18:03,005 terkirim=14225  laju=56.5 pesan/dtk  rata2=41.3  bad=0
+2026-11-24 14:18:13,565 terkirim=14712  laju=46.1 pesan/dtk  rata2=41.5  bad=0
+2026-11-24 14:18:23,597 terkirim=15206  laju=49.2 pesan/dtk  rata2=41.7  bad=0
+2026-11-24 14:18:33,614 terkirim=15701  laju=49.4 pesan/dtk  rata2=41.9  bad=0
+2026-11-24 14:18:43,620 terkirim=16104  laju=40.3 pesan/dtk  rata2=41.8  bad=0
+2026-11-24 14:18:53,968 terkirim=16483  laju=36.6 pesan/dtk  rata2=41.7  bad=0
+2026-11-24 14:19:04,253 terkirim=16820  laju=32.8 pesan/dtk  rata2=41.5  bad=0
+2026-11-24 14:19:14,757 terkirim=17180  laju=34.3 pesan/dtk  rata2=41.3  bad=0
+2026-11-24 14:19:24,758 terkirim=17584  laju=40.4 pesan/dtk  rata2=41.3  bad=0
+2026-11-24 14:19:35,112 terkirim=18014  laju=41.5 pesan/dtk  rata2=41.3  bad=0
+2026-11-24 14:19:45,194 terkirim=18434  laju=41.7 pesan/dtk  rata2=41.3  bad=0
+2026-11-24 14:19:55,772 terkirim=18895  laju=43.6 pesan/dtk  rata2=41.3  bad=0
+2026-11-24 14:20:05,928 terkirim=19336  laju=43.4 pesan/dtk  rata2=41.4  bad=0
+2026-11-24 14:20:16,347 terkirim=19821  laju=46.6 pesan/dtk  rata2=41.5  bad=0
+2026-11-24 14:20:26,349 terkirim=20245  laju=42.4 pesan/dtk  rata2=41.5  bad=0
+2026-11-24 14:20:36,445 terkirim=20584  laju=33.6 pesan/dtk  rata2=41.4  bad=0
+2026-11-24 14:20:46,582 terkirim=20861  laju=27.3 pesan/dtk  rata2=41.1  bad=0
+2026-11-24 14:20:56,910 terkirim=21156  laju=28.6 pesan/dtk  rata2=40.8  bad=0
+2026-11-24 14:21:07,314 terkirim=21484  laju=31.5 pesan/dtk  rata2=40.6  bad=0
+2026-11-24 14:21:17,968 terkirim=21785  laju=28.3 pesan/dtk  rata2=40.4  bad=0
+2026-11-24 14:21:28,317 terkirim=22082  laju=28.7 pesan/dtk  rata2=40.2  bad=0
+2026-11-24 14:21:38,541 terkirim=22371  laju=28.3 pesan/dtk  rata2=40.0  bad=0
+2026-11-24 14:21:49,272 terkirim=22658  laju=26.7 pesan/dtk  rata2=39.7  bad=0
+2026-11-24 14:21:59,833 terkirim=22981  laju=30.6 pesan/dtk  rata2=39.5  bad=0
+2026-11-24 14:22:09,977 terkirim=23348  laju=36.2 pesan/dtk  rata2=39.5  bad=0
+2026-11-24 14:22:18,937 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-11-24 14:22:18,938 <KafkaTCPTransport [192.168.100.244:9092<-49513]>: Closing transport
+2026-11-24 14:22:18,939 <KafkaConnection node_id=1 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-24 14:22:18,939 Stopping metadata refresh loop
+2026-11-24 14:22:18,941 SELESAI: 23677 pesan / 600 dtk = 39.4 pesan/dtk, reconnect=0
+2026-11-24 14:31:10,545 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: connecting to 192.168.100.244:9092 [('192.168.100.244', 9092) IPv4]
+2026-11-24 14:31:10,546 Probing node bootstrap-0 broker version
+2026-11-24 14:31:10,546 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: Connection complete.
+2026-11-24 14:31:10,650 Broker version identified as 2.6.0
+2026-11-24 14:31:10,651 Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-11-24 14:31:11,720 terhubung ke EventStreams (resume=False)
+2026-11-24 14:31:11,726 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: connecting to 192.168.100.244:9092 [('192.168.100.244', 9092) IPv4]
+2026-11-24 14:31:11,727 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: Connection complete.
+2026-11-24 14:31:11,727 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connected> [IPv4 ('192.168.100.244', 9092)]>: Closing connection. 
+2026-11-24 14:31:20,732 terkirim=337  laju=33.4 pesan/dtk  rata2=33.4  bad=0
+2026-11-24 14:31:30,880 terkirim=708  laju=36.6 pesan/dtk  rata2=35.0  bad=0
+2026-11-24 14:31:41,091 terkirim=1068  laju=35.3 pesan/dtk  rata2=35.1  bad=0
+2026-11-24 14:31:51,477 terkirim=1422  laju=34.1 pesan/dtk  rata2=34.8  bad=0
+2026-11-24 14:32:01,552 terkirim=1688  laju=26.4 pesan/dtk  rata2=33.2  bad=0
+2026-11-24 14:32:11,943 terkirim=2123  laju=41.9 pesan/dtk  rata2=34.6  bad=0
+2026-11-24 14:32:22,025 terkirim=2524  laju=39.8 pesan/dtk  rata2=35.4  bad=0
+2026-11-24 14:32:32,108 terkirim=2917  laju=39.0 pesan/dtk  rata2=35.8  bad=0
+2026-11-24 14:32:42,282 terkirim=3262  laju=33.9 pesan/dtk  rata2=35.6  bad=0
+2026-11-24 14:32:52,401 terkirim=3561  laju=29.5 pesan/dtk  rata2=35.0  bad=0
+2026-11-24 14:33:03,004 terkirim=3867  laju=28.9 pesan/dtk  rata2=34.4  bad=0
+2026-11-24 14:33:13,004 terkirim=4177  laju=31.0 pesan/dtk  rata2=34.1  bad=0
+2026-11-24 14:33:23,015 terkirim=4437  laju=26.0 pesan/dtk  rata2=33.5  bad=0
+2026-11-24 14:33:33,146 terkirim=4707  laju=26.6 pesan/dtk  rata2=33.0  bad=0
+2026-11-24 14:33:43,319 terkirim=5012  laju=30.0 pesan/dtk  rata2=32.8  bad=0
+2026-11-24 14:33:53,404 terkirim=5343  laju=32.8 pesan/dtk  rata2=32.8  bad=0
+2026-11-24 14:34:03,549 terkirim=5647  laju=30.0 pesan/dtk  rata2=32.7  bad=0
+2026-11-24 14:34:13,658 terkirim=6095  laju=44.3 pesan/dtk  rata2=33.3  bad=0
+2026-11-24 14:34:23,667 terkirim=6551  laju=45.6 pesan/dtk  rata2=33.9  bad=0
+2026-11-24 14:34:33,797 terkirim=6913  laju=35.7 pesan/dtk  rata2=34.0  bad=0
+2026-11-24 14:34:43,805 terkirim=7169  laju=25.6 pesan/dtk  rata2=33.6  bad=0
+2026-11-24 14:34:53,894 terkirim=7460  laju=28.8 pesan/dtk  rata2=33.4  bad=0
+2026-11-24 14:35:04,201 terkirim=7792  laju=32.2 pesan/dtk  rata2=33.4  bad=0
+2026-11-24 14:35:14,317 terkirim=8082  laju=28.7 pesan/dtk  rata2=33.2  bad=0
+2026-11-24 14:35:24,403 terkirim=8371  laju=28.7 pesan/dtk  rata2=33.0  bad=0
+2026-11-24 14:35:34,531 terkirim=8691  laju=31.6 pesan/dtk  rata2=32.9  bad=0
+2026-11-24 14:35:44,730 terkirim=9068  laju=37.0 pesan/dtk  rata2=33.1  bad=0
+2026-11-24 14:35:54,730 terkirim=9328  laju=26.0 pesan/dtk  rata2=32.8  bad=0
+2026-11-24 14:36:05,077 terkirim=9715  laju=37.4 pesan/dtk  rata2=33.0  bad=0
+2026-11-24 14:36:15,200 terkirim=10000  laju=28.2 pesan/dtk  rata2=32.8  bad=0
+2026-11-24 14:36:25,717 terkirim=10333  laju=31.7 pesan/dtk  rata2=32.8  bad=0
+2026-11-24 14:36:35,722 terkirim=10619  laju=28.6 pesan/dtk  rata2=32.7  bad=0
+2026-11-24 14:36:46,083 terkirim=10943  laju=31.3 pesan/dtk  rata2=32.6  bad=0
+2026-11-24 14:36:56,209 terkirim=11252  laju=30.5 pesan/dtk  rata2=32.6  bad=0
+2026-11-24 14:37:06,849 terkirim=11556  laju=28.6 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:37:16,897 terkirim=11899  laju=34.1 pesan/dtk  rata2=32.5  bad=0
+2026-11-24 14:37:26,931 terkirim=12208  laju=30.8 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:37:37,034 terkirim=12514  laju=30.3 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:37:47,252 terkirim=12807  laju=28.7 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:37:57,537 terkirim=13116  laju=30.0 pesan/dtk  rata2=32.2  bad=0
+2026-11-24 14:38:07,890 terkirim=13484  laju=35.5 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:38:18,032 terkirim=13819  laju=33.0 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:38:28,033 terkirim=14185  laju=36.6 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:38:38,187 terkirim=14496  laju=30.6 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:38:48,261 terkirim=14811  laju=31.3 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:38:59,075 terkirim=15147  laju=31.1 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:39:09,086 terkirim=15436  laju=28.9 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:39:19,091 terkirim=15807  laju=37.1 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:39:29,093 terkirim=16260  laju=45.3 pesan/dtk  rata2=32.6  bad=0
+2026-11-24 14:39:39,197 terkirim=16574  laju=31.1 pesan/dtk  rata2=32.6  bad=0
+2026-11-24 14:39:49,207 terkirim=16851  laju=27.7 pesan/dtk  rata2=32.5  bad=0
+2026-11-24 14:39:59,207 terkirim=17203  laju=35.2 pesan/dtk  rata2=32.5  bad=0
+2026-11-24 14:40:09,667 terkirim=17545  laju=32.7 pesan/dtk  rata2=32.6  bad=0
+2026-11-24 14:40:19,730 terkirim=17809  laju=26.2 pesan/dtk  rata2=32.4  bad=0
+2026-11-24 14:40:30,138 terkirim=18093  laju=27.3 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:40:40,452 terkirim=18407  laju=30.4 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:40:50,637 terkirim=18710  laju=29.7 pesan/dtk  rata2=32.3  bad=0
+2026-11-24 14:41:00,682 terkirim=19022  laju=31.1 pesan/dtk  rata2=32.2  bad=0
+2026-11-24 14:41:10,931 terkirim=19309  laju=28.0 pesan/dtk  rata2=32.2  bad=0
+2026-11-24 14:41:21,085 terkirim=19578  laju=26.5 pesan/dtk  rata2=32.1  bad=0
+2026-11-24 14:41:27,447 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 14:41:29,493 terhubung ke EventStreams (resume=True)
+2026-11-24 14:41:31,086 terkirim=19816  laju=23.8 pesan/dtk  rata2=31.9  bad=0
+2026-11-24 14:41:41,124 terkirim=20080  laju=26.3 pesan/dtk  rata2=31.8  bad=0
+2026-11-24 14:41:51,302 terkirim=20358  laju=27.3 pesan/dtk  rata2=31.8  bad=0
+2026-11-24 14:42:02,312 terkirim=20675  laju=28.8 pesan/dtk  rata2=31.7  bad=0
+2026-11-24 14:42:12,547 terkirim=20977  laju=29.5 pesan/dtk  rata2=31.7  bad=0
+2026-11-24 14:42:23,002 terkirim=21237  laju=24.9 pesan/dtk  rata2=31.6  bad=0
+2026-11-24 14:42:33,389 terkirim=21516  laju=26.9 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 14:42:43,982 terkirim=21815  laju=28.2 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 14:42:54,848 terkirim=22131  laju=29.1 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:43:04,850 terkirim=22443  laju=31.2 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:43:15,034 terkirim=22736  laju=28.8 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:43:25,078 terkirim=23043  laju=30.6 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:43:35,259 terkirim=23316  laju=26.8 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:43:45,270 terkirim=23614  laju=29.8 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:43:55,476 terkirim=23920  laju=30.0 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:44:05,550 terkirim=24265  laju=34.2 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:44:15,557 terkirim=24585  laju=32.0 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:44:26,325 terkirim=25004  laju=38.9 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:44:36,489 terkirim=25330  laju=32.1 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:44:46,600 terkirim=25638  laju=30.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:44:56,785 terkirim=25952  laju=30.8 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:45:06,987 terkirim=26273  laju=31.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:45:17,123 terkirim=26563  laju=28.6 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:45:27,202 terkirim=26853  laju=28.8 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:45:37,533 terkirim=27154  laju=29.1 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:45:47,639 terkirim=27448  laju=29.1 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:45:57,930 terkirim=27750  laju=29.3 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:46:07,932 terkirim=27989  laju=23.9 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:46:18,375 terkirim=28284  laju=28.2 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:46:28,379 terkirim=28567  laju=28.3 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:46:38,498 terkirim=28908  laju=33.7 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:46:48,509 terkirim=29213  laju=30.5 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:46:58,666 terkirim=29480  laju=26.3 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:47:08,816 terkirim=29747  laju=26.3 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:47:19,206 terkirim=30020  laju=26.3 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:47:29,523 terkirim=30364  laju=33.3 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:47:39,546 terkirim=30603  laju=23.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:47:49,574 terkirim=30883  laju=27.9 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:47:59,716 terkirim=31150  laju=26.3 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:48:10,025 terkirim=31383  laju=22.6 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 14:48:11,695 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 14:48:13,730 terhubung ke EventStreams (resume=True)
+2026-11-24 14:48:20,025 terkirim=31732  laju=34.9 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 14:48:30,323 terkirim=32114  laju=37.1 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:48:40,920 terkirim=32381  laju=25.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 14:48:50,987 terkirim=32752  laju=36.9 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:49:01,009 terkirim=33091  laju=33.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:49:11,387 terkirim=33388  laju=28.6 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:49:21,558 terkirim=33693  laju=30.0 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 14:49:31,644 terkirim=34084  laju=38.8 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:49:41,654 terkirim=34426  laju=34.2 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:49:51,658 terkirim=34782  laju=35.6 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:50:01,728 terkirim=35083  laju=29.9 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:50:11,740 terkirim=35477  laju=39.4 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:50:22,051 terkirim=35845  laju=35.7 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:50:32,056 terkirim=36156  laju=31.1 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:50:42,170 terkirim=36501  laju=34.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:50:52,405 terkirim=36952  laju=44.1 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:51:02,418 terkirim=37272  laju=32.0 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:51:12,418 terkirim=37595  laju=32.3 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:51:22,467 terkirim=37843  laju=24.7 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:51:32,481 terkirim=38158  laju=31.5 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:51:42,497 terkirim=38409  laju=25.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:51:52,498 terkirim=38747  laju=33.8 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:52:02,550 terkirim=39033  laju=28.5 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:52:12,550 terkirim=39365  laju=33.2 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:52:22,787 terkirim=39664  laju=29.2 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:52:32,876 terkirim=40026  laju=35.9 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:52:42,907 terkirim=40355  laju=32.8 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:52:53,378 terkirim=40668  laju=29.9 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:53:03,440 terkirim=40981  laju=31.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:53:13,819 terkirim=41281  laju=28.9 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:53:23,837 terkirim=41715  laju=43.3 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:53:33,859 terkirim=42149  laju=43.3 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:53:43,871 terkirim=42465  laju=31.6 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:53:53,874 terkirim=42832  laju=36.7 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:54:04,364 terkirim=43144  laju=29.7 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:54:14,539 terkirim=43426  laju=27.7 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 14:54:25,251 terkirim=43687  laju=24.4 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:54:35,256 terkirim=44014  laju=32.7 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:54:45,265 terkirim=44290  laju=27.6 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:54:55,504 terkirim=44598  laju=30.1 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:55:06,262 terkirim=44912  laju=29.2 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:55:16,265 terkirim=45235  laju=32.3 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:55:26,298 terkirim=45494  laju=25.8 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 14:55:36,670 terkirim=45773  laju=26.9 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:55:46,670 terkirim=46084  laju=31.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:55:56,717 terkirim=46345  laju=26.0 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:56:06,804 terkirim=46661  laju=31.3 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:56:16,912 terkirim=46965  laju=30.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:56:26,976 terkirim=47369  laju=40.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:56:36,982 terkirim=47683  laju=31.4 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:56:47,539 terkirim=47936  laju=24.0 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:56:57,550 terkirim=48214  laju=27.8 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:57:07,827 terkirim=48544  laju=32.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:57:17,853 terkirim=48851  laju=30.6 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:57:27,857 terkirim=49148  laju=29.7 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:57:38,137 terkirim=49453  laju=29.7 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 14:57:48,146 terkirim=49713  laju=26.0 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:57:58,208 terkirim=49958  laju=24.3 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:58:08,468 terkirim=50242  laju=27.7 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:58:18,794 terkirim=50554  laju=30.2 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:58:28,997 terkirim=50880  laju=32.0 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:58:39,249 terkirim=51244  laju=35.5 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:58:49,256 terkirim=51520  laju=27.6 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:58:59,596 terkirim=51846  laju=31.5 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:59:09,647 terkirim=52111  laju=26.4 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 14:59:19,648 terkirim=52451  laju=34.0 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:59:29,848 terkirim=52767  laju=31.0 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:59:39,958 terkirim=53188  laju=41.6 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 14:59:50,014 terkirim=53504  laju=31.4 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:00:00,597 terkirim=53832  laju=31.0 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:00:10,626 terkirim=54120  laju=28.7 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:00:20,774 terkirim=54478  laju=35.3 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:00:31,337 terkirim=54788  laju=29.3 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:00:42,171 terkirim=55085  laju=27.4 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:00:52,175 terkirim=55408  laju=32.3 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:01:02,240 terkirim=55852  laju=44.1 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:01:02,491 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:01:04,537 terhubung ke EventStreams (resume=True)
+2026-11-24 15:01:12,287 terkirim=56268  laju=41.4 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:01:22,423 terkirim=56584  laju=31.2 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:01:32,539 terkirim=56938  laju=35.0 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:01:42,746 terkirim=57243  laju=29.9 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:01:52,918 terkirim=57546  laju=29.8 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:02:03,061 terkirim=57951  laju=39.9 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:02:13,320 terkirim=58337  laju=37.6 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:02:23,322 terkirim=58727  laju=39.0 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:02:33,512 terkirim=59044  laju=31.1 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:02:43,548 terkirim=59352  laju=30.7 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:02:53,751 terkirim=59675  laju=31.7 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:03:03,790 terkirim=60001  laju=32.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:03:13,805 terkirim=60337  laju=33.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:03:23,946 terkirim=60784  laju=44.1 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:03:33,969 terkirim=61058  laju=27.3 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:03:44,059 terkirim=61341  laju=28.0 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:03:54,812 terkirim=61635  laju=27.3 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:04:05,362 terkirim=61990  laju=33.6 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:04:15,500 terkirim=62315  laju=32.1 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:04:25,501 terkirim=62669  laju=35.4 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:04:35,606 terkirim=63128  laju=45.4 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:04:45,611 terkirim=63465  laju=33.7 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:04:55,713 terkirim=63739  laju=27.1 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:05:05,911 terkirim=64012  laju=26.8 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:05:15,948 terkirim=64333  laju=32.0 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:05:26,150 terkirim=64608  laju=27.0 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:05:36,150 terkirim=64886  laju=27.8 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:05:38,792 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:05:40,820 terhubung ke EventStreams (resume=True)
+2026-11-24 15:05:46,161 terkirim=65061  laju=17.5 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:05:56,168 terkirim=65408  laju=34.7 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:06:06,258 terkirim=65762  laju=35.1 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:06:16,694 terkirim=66069  laju=29.4 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:06:26,841 terkirim=66519  laju=44.3 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:06:37,230 terkirim=66841  laju=31.0 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:06:47,338 terkirim=67149  laju=30.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:06:57,422 terkirim=67496  laju=34.4 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:07:07,431 terkirim=67732  laju=23.6 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:07:17,456 terkirim=68048  laju=31.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:07:27,851 terkirim=68375  laju=31.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:07:37,855 terkirim=68741  laju=36.6 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:07:47,860 terkirim=69230  laju=48.9 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:07:57,872 terkirim=69642  laju=41.1 pesan/dtk  rata2=31.6  bad=0
+2026-11-24 15:08:08,251 terkirim=69966  laju=31.2 pesan/dtk  rata2=31.6  bad=0
+2026-11-24 15:08:19,220 terkirim=70288  laju=29.4 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:08:29,230 terkirim=70557  laju=26.9 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:08:39,653 terkirim=70870  laju=30.0 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:08:50,312 terkirim=71180  laju=29.1 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:09:00,499 terkirim=71470  laju=28.5 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:09:10,501 terkirim=71783  laju=31.3 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:09:20,551 terkirim=72074  laju=29.0 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:09:30,779 terkirim=72388  laju=30.7 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:09:40,783 terkirim=72664  laju=27.6 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:09:51,404 terkirim=73026  laju=34.1 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:10:01,774 terkirim=73376  laju=33.8 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:10:11,778 terkirim=73733  laju=35.7 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:10:21,794 terkirim=74029  laju=29.6 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:10:31,798 terkirim=74356  laju=32.7 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:10:41,874 terkirim=74647  laju=28.9 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:10:51,899 terkirim=74932  laju=28.4 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:11:02,044 terkirim=75214  laju=27.8 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:11:12,159 terkirim=75530  laju=31.2 pesan/dtk  rata2=31.5  bad=0
+2026-11-24 15:11:22,302 terkirim=75821  laju=28.7 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:11:32,333 terkirim=76137  laju=31.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:11:42,508 terkirim=76436  laju=29.4 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:11:53,221 terkirim=76698  laju=24.5 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:12:03,321 terkirim=77029  laju=32.8 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:12:13,697 terkirim=77280  laju=24.2 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:12:23,908 terkirim=77557  laju=27.1 pesan/dtk  rata2=31.4  bad=0
+2026-11-24 15:12:34,008 terkirim=77810  laju=25.1 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:12:44,138 terkirim=78126  laju=31.2 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:12:48,692 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:12:51,003 terhubung ke EventStreams (resume=True)
+2026-11-24 15:12:54,143 terkirim=78191  laju=6.5 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:13:04,204 terkirim=78646  laju=45.2 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:13:14,316 terkirim=78968  laju=31.8 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:13:25,041 terkirim=79230  laju=24.4 pesan/dtk  rata2=31.3  bad=0
+2026-11-24 15:13:35,197 terkirim=79479  laju=24.5 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:13:45,552 terkirim=79734  laju=24.6 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:13:55,678 terkirim=80006  laju=26.9 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:14:05,857 terkirim=80297  laju=28.6 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:14:15,868 terkirim=80532  laju=23.5 pesan/dtk  rata2=31.2  bad=0
+2026-11-24 15:14:26,150 terkirim=80728  laju=19.1 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:14:36,513 terkirim=80976  laju=23.9 pesan/dtk  rata2=31.1  bad=0
+2026-11-24 15:14:46,850 terkirim=81179  laju=19.6 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 15:14:56,905 terkirim=81437  laju=25.7 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 15:15:07,063 terkirim=81752  laju=31.0 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 15:15:17,116 terkirim=82060  laju=30.6 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 15:15:27,235 terkirim=82355  laju=29.2 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 15:15:37,459 terkirim=82563  laju=20.3 pesan/dtk  rata2=31.0  bad=0
+2026-11-24 15:15:47,612 terkirim=82850  laju=28.3 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:15:57,899 terkirim=83124  laju=26.6 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:16:07,981 terkirim=83401  laju=27.5 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:16:17,991 terkirim=83694  laju=29.3 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:16:28,001 terkirim=83930  laju=23.6 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:16:38,629 terkirim=84252  laju=30.3 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:16:48,955 terkirim=84549  laju=28.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:16:59,040 terkirim=84832  laju=28.1 pesan/dtk  rata2=30.9  bad=0
+2026-11-24 15:17:09,114 terkirim=85078  laju=24.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:17:19,479 terkirim=85401  laju=31.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:17:29,483 terkirim=85685  laju=28.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:17:40,019 terkirim=85964  laju=26.5 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:17:50,427 terkirim=86217  laju=24.3 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:18:00,585 terkirim=86524  laju=30.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:18:10,601 terkirim=86762  laju=23.8 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:18:20,702 terkirim=87057  laju=29.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-24 15:18:31,332 terkirim=87342  laju=26.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:18:41,333 terkirim=87597  laju=25.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:18:51,796 terkirim=87845  laju=23.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:19:02,055 terkirim=88129  laju=27.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:19:12,151 terkirim=88397  laju=26.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:19:22,211 terkirim=88673  laju=27.4 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:19:32,397 terkirim=89016  laju=33.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:19:42,405 terkirim=89291  laju=27.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:19:52,460 terkirim=89632  laju=33.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:20:02,640 terkirim=89905  laju=26.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:20:12,734 terkirim=90162  laju=25.5 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:20:22,769 terkirim=90454  laju=29.1 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:20:32,910 terkirim=90759  laju=30.1 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:20:43,156 terkirim=91135  laju=36.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:20:53,405 terkirim=91470  laju=32.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:21:03,406 terkirim=91789  laju=31.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:21:13,406 terkirim=92134  laju=34.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:21:23,570 terkirim=92437  laju=29.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:21:33,663 terkirim=92713  laju=27.3 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:21:43,665 terkirim=93042  laju=32.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:21:53,834 terkirim=93389  laju=34.1 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:22:03,900 terkirim=93704  laju=31.3 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:22:13,903 terkirim=94026  laju=32.2 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:22:24,007 terkirim=94297  laju=26.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:22:34,080 terkirim=94536  laju=23.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:22:44,123 terkirim=94888  laju=35.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:22:54,623 terkirim=95198  laju=29.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:23:04,648 terkirim=95469  laju=27.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:23:14,649 terkirim=95709  laju=24.0 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:23:24,918 terkirim=95938  laju=22.3 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:23:35,068 terkirim=96216  laju=27.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:23:45,071 terkirim=96521  laju=30.5 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:23:55,384 terkirim=96816  laju=28.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:24:05,484 terkirim=97105  laju=28.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:24:15,759 terkirim=97438  laju=32.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:24:25,895 terkirim=97731  laju=28.9 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:24:35,898 terkirim=97998  laju=26.7 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:24:45,907 terkirim=98416  laju=41.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:24:56,338 terkirim=98869  laju=43.4 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:25:06,466 terkirim=99224  laju=35.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:25:16,505 terkirim=99524  laju=29.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:25:26,606 terkirim=99867  laju=34.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:25:36,778 terkirim=100213  laju=34.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:25:46,924 terkirim=100738  laju=51.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:25:57,175 terkirim=101043  laju=29.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:26:07,178 terkirim=101275  laju=23.2 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:26:17,411 terkirim=101479  laju=19.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:26:28,059 terkirim=101733  laju=23.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:26:38,225 terkirim=102033  laju=29.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:26:48,488 terkirim=102283  laju=24.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:26:58,803 terkirim=102514  laju=22.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:27:09,018 terkirim=102732  laju=21.3 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:27:19,020 terkirim=103027  laju=29.5 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:27:29,254 terkirim=103320  laju=28.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:27:39,558 terkirim=103587  laju=25.9 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:27:49,573 terkirim=103872  laju=28.5 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:27:50,480 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:27:52,536 terhubung ke EventStreams (resume=True)
+2026-11-24 15:27:59,751 terkirim=104257  laju=37.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:28:10,131 terkirim=104556  laju=28.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:28:20,386 terkirim=104857  laju=29.3 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:28:30,392 terkirim=105188  laju=33.1 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:28:40,554 terkirim=105530  laju=33.7 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:28:50,575 terkirim=105771  laju=24.0 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:29:00,664 terkirim=106085  laju=31.1 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:29:10,709 terkirim=106386  laju=30.0 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:29:20,965 terkirim=106651  laju=25.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:29:30,987 terkirim=106938  laju=28.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:29:41,010 terkirim=107243  laju=30.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:29:51,157 terkirim=107538  laju=29.1 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:30:01,185 terkirim=107828  laju=28.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:30:11,438 terkirim=108109  laju=27.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:30:21,825 terkirim=108403  laju=28.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:30:31,828 terkirim=108726  laju=32.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:30:41,933 terkirim=109061  laju=33.2 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:30:52,264 terkirim=109364  laju=29.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:31:02,356 terkirim=109624  laju=25.8 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:31:12,359 terkirim=109905  laju=28.1 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:31:22,362 terkirim=110209  laju=30.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:31:32,422 terkirim=110481  laju=27.0 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:31:42,546 terkirim=110703  laju=21.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:31:53,100 terkirim=111093  laju=37.0 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:32:03,997 terkirim=111430  laju=30.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:32:14,176 terkirim=111760  laju=32.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:32:24,231 terkirim=112110  laju=34.8 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:32:34,415 terkirim=112527  laju=40.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:32:44,882 terkirim=112900  laju=35.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:32:55,147 terkirim=113238  laju=32.9 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:33:05,216 terkirim=113544  laju=30.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:33:15,335 terkirim=113874  laju=32.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:33:25,358 terkirim=114193  laju=31.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:33:35,384 terkirim=114492  laju=29.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:33:45,680 terkirim=114791  laju=29.0 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:33:55,724 terkirim=115159  laju=36.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:33:59,200 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:34:01,483 terhubung ke EventStreams (resume=True)
+2026-11-24 15:34:05,876 terkirim=115275  laju=11.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:34:15,898 terkirim=115953  laju=67.7 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:34:25,967 terkirim=116359  laju=40.3 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:34:35,971 terkirim=116624  laju=26.5 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:34:46,225 terkirim=116965  laju=33.3 pesan/dtk  rata2=30.7  bad=0
+2026-11-24 15:34:56,390 terkirim=117230  laju=26.1 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:35:09,410 terkirim=117460  laju=17.7 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:35:19,552 terkirim=117781  laju=31.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:35:29,861 terkirim=118086  laju=29.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:35:40,095 terkirim=118391  laju=29.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:35:50,247 terkirim=118639  laju=24.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:36:00,406 terkirim=118930  laju=28.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:36:10,476 terkirim=119188  laju=25.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:36:20,927 terkirim=119503  laju=30.1 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:36:30,934 terkirim=119837  laju=33.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:36:41,060 terkirim=120133  laju=29.2 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:36:51,204 terkirim=120470  laju=33.2 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:37:01,207 terkirim=120696  laju=22.6 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:37:11,264 terkirim=120982  laju=28.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:37:21,287 terkirim=121320  laju=33.7 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:37:31,339 terkirim=121599  laju=27.8 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:37:41,390 terkirim=121949  laju=34.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:37:51,663 terkirim=122205  laju=24.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:38:01,736 terkirim=122505  laju=29.8 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:38:11,739 terkirim=122778  laju=27.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:38:21,893 terkirim=123013  laju=23.1 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:38:31,896 terkirim=123259  laju=24.6 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:38:41,937 terkirim=123576  laju=31.6 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:38:52,240 terkirim=123958  laju=37.1 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:39:02,533 terkirim=124365  laju=39.5 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:39:12,534 terkirim=124719  laju=35.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:39:22,671 terkirim=124993  laju=27.0 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:39:32,943 terkirim=125287  laju=28.6 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:39:42,945 terkirim=125594  laju=30.7 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:39:53,462 terkirim=125921  laju=31.1 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:40:03,769 terkirim=126213  laju=28.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:40:14,053 terkirim=126515  laju=29.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:40:24,315 terkirim=126842  laju=31.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:40:34,554 terkirim=127123  laju=27.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:40:44,882 terkirim=127464  laju=33.0 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:40:54,913 terkirim=127780  laju=31.5 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:41:04,930 terkirim=128128  laju=34.7 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:41:15,051 terkirim=128443  laju=31.1 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:41:25,292 terkirim=128817  laju=36.5 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:41:35,885 terkirim=129139  laju=30.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:41:46,330 terkirim=129457  laju=30.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:41:56,384 terkirim=129753  laju=29.4 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:42:06,386 terkirim=130091  laju=33.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-24 15:42:11,538 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:42:13,826 terhubung ke EventStreams (resume=True)
+2026-11-24 15:42:23,863 terkirim=130212  laju=6.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:42:33,865 terkirim=130825  laju=61.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:42:43,907 terkirim=131121  laju=29.5 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:42:54,198 terkirim=131392  laju=26.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:43:04,228 terkirim=131692  laju=29.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:43:14,329 terkirim=132003  laju=30.8 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:43:24,333 terkirim=132298  laju=29.5 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:43:34,337 terkirim=132585  laju=28.7 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:43:44,720 terkirim=132930  laju=33.2 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:43:54,988 terkirim=133259  laju=32.0 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:44:05,369 terkirim=133570  laju=30.0 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:44:15,921 terkirim=133857  laju=27.2 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:44:25,939 terkirim=134109  laju=25.2 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:44:36,175 terkirim=134358  laju=24.3 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:44:46,179 terkirim=134615  laju=25.7 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:44:56,192 terkirim=134902  laju=28.7 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:45:06,335 terkirim=135200  laju=29.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:45:16,344 terkirim=135432  laju=23.2 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:45:26,810 terkirim=135741  laju=29.5 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:45:37,505 terkirim=136055  laju=29.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-24 15:45:47,721 terkirim=136322  laju=26.1 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:45:57,782 terkirim=136565  laju=24.2 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:46:07,788 terkirim=136903  laju=33.8 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:46:17,942 terkirim=137173  laju=26.6 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:46:27,959 terkirim=137460  laju=28.6 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:46:37,966 terkirim=137755  laju=29.5 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:46:48,541 terkirim=138015  laju=24.6 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:46:58,548 terkirim=138268  laju=25.3 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:47:08,553 terkirim=138546  laju=27.8 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:47:18,779 terkirim=138825  laju=27.3 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:47:28,851 terkirim=139199  laju=37.1 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:47:38,913 terkirim=139490  laju=28.9 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:47:48,961 terkirim=139743  laju=25.2 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:47:59,146 terkirim=139990  laju=24.3 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:48:09,199 terkirim=140300  laju=30.8 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:48:19,323 terkirim=140530  laju=22.7 pesan/dtk  rata2=30.4  bad=0
+2026-11-24 15:48:29,545 terkirim=140776  laju=24.1 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:48:39,748 terkirim=141046  laju=26.5 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:48:49,835 terkirim=141302  laju=25.4 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:48:59,937 terkirim=141536  laju=23.2 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:49:09,938 terkirim=141779  laju=24.3 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:49:19,939 terkirim=142033  laju=25.4 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:49:30,066 terkirim=142263  laju=22.7 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:49:38,523 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:49:40,570 terhubung ke EventStreams (resume=True)
+2026-11-24 15:49:40,574 terkirim=142450  laju=17.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:49:50,802 terkirim=142870  laju=41.1 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:50:00,818 terkirim=143152  laju=28.2 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:50:11,220 terkirim=143508  laju=34.2 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:50:21,233 terkirim=143809  laju=30.1 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:50:31,243 terkirim=144096  laju=28.7 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:50:41,250 terkirim=144390  laju=29.4 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:50:51,359 terkirim=144715  laju=32.2 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:51:01,472 terkirim=145001  laju=28.3 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:51:11,617 terkirim=145262  laju=25.7 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:51:21,740 terkirim=145548  laju=28.3 pesan/dtk  rata2=30.3  bad=0
+2026-11-24 15:51:31,775 terkirim=145817  laju=26.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:51:42,126 terkirim=146063  laju=23.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:51:52,144 terkirim=146325  laju=26.2 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:52:02,264 terkirim=146667  laju=33.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:52:12,448 terkirim=146965  laju=29.3 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:52:22,483 terkirim=147225  laju=25.9 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:52:32,485 terkirim=147486  laju=26.1 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:52:42,487 terkirim=147762  laju=27.6 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:52:52,530 terkirim=148058  laju=29.5 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:53:02,532 terkirim=148334  laju=27.6 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:53:12,712 terkirim=148611  laju=27.2 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:53:22,744 terkirim=148902  laju=29.0 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:53:32,848 terkirim=149197  laju=29.2 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:53:42,963 terkirim=149475  laju=27.5 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:53:53,352 terkirim=149754  laju=26.9 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:54:03,791 terkirim=150083  laju=31.5 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:54:14,474 terkirim=150375  laju=27.3 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:54:24,568 terkirim=150654  laju=27.6 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:54:34,920 terkirim=150924  laju=26.1 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:54:44,965 terkirim=151188  laju=26.3 pesan/dtk  rata2=30.2  bad=0
+2026-11-24 15:54:55,068 terkirim=151446  laju=25.5 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:55:05,208 terkirim=151723  laju=27.3 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:55:15,810 terkirim=151969  laju=23.2 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:55:26,228 terkirim=152211  laju=23.2 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:55:36,278 terkirim=152483  laju=27.1 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:55:46,334 terkirim=152729  laju=24.5 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:55:56,606 terkirim=153029  laju=29.2 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:56:06,720 terkirim=153342  laju=30.9 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:56:17,031 terkirim=153626  laju=27.5 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:56:27,636 terkirim=153930  laju=28.7 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:56:32,309 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 15:56:34,558 terhubung ke EventStreams (resume=True)
+2026-11-24 15:56:40,263 terkirim=154008  laju=6.2 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:56:50,493 terkirim=154533  laju=51.3 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:57:00,594 terkirim=154781  laju=24.6 pesan/dtk  rata2=30.1  bad=0
+2026-11-24 15:57:10,724 terkirim=155047  laju=26.3 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:57:20,775 terkirim=155339  laju=29.1 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:57:30,814 terkirim=155612  laju=27.2 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:57:41,210 terkirim=155815  laju=19.5 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:57:51,281 terkirim=156064  laju=24.7 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:58:01,554 terkirim=156346  laju=27.5 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:58:12,026 terkirim=156622  laju=26.4 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:58:22,044 terkirim=156879  laju=25.7 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:58:32,145 terkirim=157127  laju=24.6 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:58:42,443 terkirim=157366  laju=23.2 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:58:52,575 terkirim=157664  laju=29.4 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:59:02,640 terkirim=157992  laju=32.6 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:59:12,698 terkirim=158251  laju=25.8 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:59:22,702 terkirim=158503  laju=25.2 pesan/dtk  rata2=30.0  bad=0
+2026-11-24 15:59:32,868 terkirim=158753  laju=24.6 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 15:59:43,101 terkirim=159049  laju=28.9 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 15:59:53,106 terkirim=159265  laju=21.6 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:00:03,815 terkirim=159534  laju=25.1 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:00:13,824 terkirim=159805  laju=27.1 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:00:23,969 terkirim=160079  laju=27.0 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:00:34,088 terkirim=160394  laju=31.1 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:00:44,590 terkirim=160632  laju=22.7 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:00:54,869 terkirim=161006  laju=36.4 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:01:05,215 terkirim=161242  laju=22.8 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:01:15,273 terkirim=161522  laju=27.8 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:01:25,275 terkirim=161744  laju=22.2 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:01:35,286 terkirim=161990  laju=24.6 pesan/dtk  rata2=29.9  bad=0
+2026-11-24 16:01:45,318 terkirim=162193  laju=20.2 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:01:55,327 terkirim=162404  laju=21.1 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:02:05,327 terkirim=162645  laju=24.1 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:02:15,602 terkirim=162838  laju=18.8 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:02:25,910 terkirim=163099  laju=25.3 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:02:36,224 terkirim=163367  laju=26.0 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:02:46,227 terkirim=163615  laju=24.8 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:02:56,321 terkirim=163870  laju=25.3 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:03:06,323 terkirim=164119  laju=24.9 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:03:16,407 terkirim=164395  laju=27.4 pesan/dtk  rata2=29.8  bad=0
+2026-11-24 16:03:26,407 terkirim=164688  laju=29.3 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:03:36,495 terkirim=164957  laju=26.7 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:03:46,531 terkirim=165226  laju=26.8 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:03:56,850 terkirim=165471  laju=23.7 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:04:07,169 terkirim=165771  laju=29.1 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:04:14,231 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 16:04:16,276 terhubung ke EventStreams (resume=True)
+2026-11-24 16:04:17,213 terkirim=166050  laju=27.8 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:04:27,477 terkirim=166352  laju=29.4 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:04:37,745 terkirim=166656  laju=29.6 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:04:47,869 terkirim=166927  laju=26.8 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:04:58,110 terkirim=167255  laju=32.0 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:05:08,115 terkirim=167527  laju=27.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:05:18,369 terkirim=167801  laju=26.7 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:05:28,481 terkirim=168046  laju=24.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:05:38,537 terkirim=168408  laju=36.0 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:05:48,922 terkirim=168658  laju=24.1 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:05:58,950 terkirim=168993  laju=33.4 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:06:09,199 terkirim=169277  laju=27.7 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:06:19,220 terkirim=169650  laju=37.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:06:29,224 terkirim=169907  laju=25.7 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:06:39,340 terkirim=170193  laju=28.3 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:06:49,484 terkirim=170529  laju=33.1 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:06:59,601 terkirim=170762  laju=23.0 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:07:09,603 terkirim=171050  laju=28.8 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:07:19,709 terkirim=171365  laju=31.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:07:29,719 terkirim=171612  laju=24.7 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:07:39,899 terkirim=171938  laju=32.0 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:07:50,022 terkirim=172256  laju=31.4 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:08:00,102 terkirim=172554  laju=29.6 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:08:10,431 terkirim=172799  laju=23.7 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:08:20,616 terkirim=173089  laju=28.5 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:08:30,618 terkirim=173361  laju=27.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:08:40,720 terkirim=173692  laju=32.8 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:08:51,127 terkirim=173947  laju=24.5 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:09:01,131 terkirim=174203  laju=25.6 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:09:11,369 terkirim=174492  laju=28.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:09:21,902 terkirim=174787  laju=28.0 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:09:31,917 terkirim=175134  laju=34.6 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:09:42,191 terkirim=175482  laju=33.9 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:09:52,295 terkirim=175743  laju=25.8 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:10:02,425 terkirim=176006  laju=26.0 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:10:12,751 terkirim=176288  laju=27.3 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:10:22,814 terkirim=176553  laju=26.3 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:10:33,554 terkirim=176881  laju=30.5 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:10:43,746 terkirim=177169  laju=28.3 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:10:53,910 terkirim=177468  laju=29.4 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:11:04,020 terkirim=177713  laju=24.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-24 16:11:14,232 terkirim=177959  laju=24.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:11:24,514 terkirim=178217  laju=25.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:11:34,689 terkirim=178540  laju=31.7 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:11:44,701 terkirim=178813  laju=27.3 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:11:54,708 terkirim=179073  laju=26.0 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:12:04,709 terkirim=179307  laju=23.4 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:12:15,007 terkirim=179591  laju=27.6 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:12:25,357 terkirim=179861  laju=26.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:12:35,413 terkirim=180113  laju=25.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:12:46,060 terkirim=180427  laju=29.5 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:12:56,498 terkirim=180736  laju=29.6 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:13:06,679 terkirim=181086  laju=34.4 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:13:16,817 terkirim=181412  laju=32.2 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:13:26,836 terkirim=181705  laju=29.2 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:13:36,849 terkirim=181986  laju=28.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:13:46,952 terkirim=182260  laju=27.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:13:57,444 terkirim=182573  laju=29.8 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:14:07,489 terkirim=182861  laju=28.7 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:14:17,733 terkirim=183162  laju=29.4 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:14:27,739 terkirim=183475  laju=31.3 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:14:38,187 terkirim=183698  laju=21.3 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:14:48,252 terkirim=183976  laju=27.6 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:14:58,376 terkirim=184259  laju=28.0 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:15:09,044 terkirim=184557  laju=27.9 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:15:19,167 terkirim=184889  laju=32.8 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:15:29,724 terkirim=185217  laju=31.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:15:39,857 terkirim=185468  laju=24.8 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:15:50,182 terkirim=185787  laju=30.9 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:16:00,317 terkirim=186030  laju=24.0 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:16:10,364 terkirim=186314  laju=28.3 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:16:20,670 terkirim=186636  laju=31.2 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:16:30,677 terkirim=186896  laju=26.0 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:16:41,058 terkirim=187181  laju=27.5 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:16:51,119 terkirim=187468  laju=28.5 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:17:01,189 terkirim=187761  laju=29.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:17:11,191 terkirim=188048  laju=28.7 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:17:21,316 terkirim=188323  laju=27.2 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:17:31,330 terkirim=188557  laju=23.4 pesan/dtk  rata2=29.6  bad=0
+2026-11-24 16:17:41,453 terkirim=188827  laju=26.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:17:51,544 terkirim=189099  laju=27.0 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:18:01,759 terkirim=189366  laju=26.1 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:18:11,789 terkirim=189623  laju=25.6 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:18:22,482 terkirim=189921  laju=27.9 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:18:33,061 terkirim=190171  laju=23.6 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:18:43,171 terkirim=190443  laju=26.9 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:18:53,300 terkirim=190729  laju=28.2 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:19:04,058 terkirim=191016  laju=26.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:19:14,381 terkirim=191260  laju=23.6 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:19:15,939 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 16:19:17,983 terhubung ke EventStreams (resume=True)
+2026-11-24 16:19:24,727 terkirim=191561  laju=29.1 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:19:34,781 terkirim=191825  laju=26.3 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:19:44,882 terkirim=192115  laju=28.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:19:55,097 terkirim=192345  laju=22.5 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:20:05,142 terkirim=192611  laju=26.5 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:20:15,245 terkirim=192835  laju=22.2 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:20:25,534 terkirim=193099  laju=25.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:20:35,789 terkirim=193378  laju=27.2 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:20:46,228 terkirim=193717  laju=32.5 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:20:56,324 terkirim=194084  laju=36.4 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:21:06,329 terkirim=194407  laju=32.3 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:21:16,493 terkirim=194648  laju=23.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:21:26,493 terkirim=194869  laju=22.1 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:21:36,495 terkirim=195121  laju=25.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:21:46,871 terkirim=195375  laju=24.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:21:56,878 terkirim=195606  laju=23.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:22:06,946 terkirim=195863  laju=25.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:22:17,055 terkirim=196159  laju=29.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:22:27,256 terkirim=196409  laju=24.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:22:37,267 terkirim=196762  laju=35.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:22:47,545 terkirim=197104  laju=33.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:22:57,565 terkirim=197339  laju=23.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:23:07,587 terkirim=197582  laju=24.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:23:17,686 terkirim=197855  laju=27.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:23:28,042 terkirim=198124  laju=26.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:23:38,167 terkirim=198421  laju=29.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:23:48,344 terkirim=198690  laju=26.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:23:58,965 terkirim=198987  laju=28.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:24:09,050 terkirim=199300  laju=31.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:24:19,188 terkirim=199566  laju=26.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:24:29,249 terkirim=199806  laju=23.9 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:24:39,261 terkirim=200070  laju=26.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:24:49,367 terkirim=200348  laju=27.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:24:59,475 terkirim=200688  laju=33.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:25:09,521 terkirim=201014  laju=32.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:25:19,522 terkirim=201325  laju=31.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:25:29,523 terkirim=201586  laju=26.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:25:39,530 terkirim=201844  laju=25.8 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:25:49,914 terkirim=202070  laju=21.8 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:26:00,360 terkirim=202388  laju=30.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:26:11,110 terkirim=202732  laju=32.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:26:21,264 terkirim=203008  laju=27.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:26:31,325 terkirim=203353  laju=34.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:26:41,661 terkirim=203666  laju=30.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:26:51,681 terkirim=203969  laju=30.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:27:01,681 terkirim=204204  laju=23.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:27:12,505 terkirim=204474  laju=24.9 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:27:22,515 terkirim=204760  laju=28.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:27:32,693 terkirim=205085  laju=31.9 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:27:42,731 terkirim=205432  laju=34.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:27:52,757 terkirim=205713  laju=28.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:28:03,039 terkirim=206028  laju=30.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:28:13,223 terkirim=206334  laju=30.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:28:23,248 terkirim=206597  laju=26.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:28:33,331 terkirim=206922  laju=32.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:28:43,357 terkirim=207216  laju=29.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:28:53,383 terkirim=207489  laju=27.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:29:03,549 terkirim=207769  laju=27.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:29:13,560 terkirim=208083  laju=31.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:29:23,581 terkirim=208339  laju=25.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:29:33,760 terkirim=208620  laju=27.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:29:43,763 terkirim=208872  laju=25.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:29:53,888 terkirim=209173  laju=29.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:30:03,888 terkirim=209483  laju=31.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:30:13,943 terkirim=209761  laju=27.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:30:23,967 terkirim=210028  laju=26.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:30:34,304 terkirim=210318  laju=28.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:30:44,509 terkirim=210598  laju=27.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:30:54,789 terkirim=210856  laju=25.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:31:04,864 terkirim=211085  laju=22.7 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:31:14,869 terkirim=211376  laju=29.1 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:31:24,921 terkirim=211695  laju=31.7 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:31:35,141 terkirim=211962  laju=26.1 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:31:45,150 terkirim=212319  laju=35.7 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:31:55,335 terkirim=212578  laju=25.4 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:32:05,345 terkirim=212865  laju=28.7 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:32:15,350 terkirim=213129  laju=26.4 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:32:25,610 terkirim=213394  laju=25.8 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:32:36,043 terkirim=213687  laju=28.1 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:32:46,055 terkirim=213924  laju=23.7 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:32:56,057 terkirim=214206  laju=28.2 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:33:06,060 terkirim=214516  laju=31.0 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:33:16,179 terkirim=214888  laju=36.8 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:33:26,190 terkirim=215308  laju=42.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:33:36,305 terkirim=215702  laju=39.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:33:46,595 terkirim=215963  laju=25.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:33:56,741 terkirim=216257  laju=29.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:34:06,757 terkirim=216645  laju=38.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:34:16,820 terkirim=216937  laju=29.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:34:18,662 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 16:34:20,714 terhubung ke EventStreams (resume=True)
+2026-11-24 16:34:27,010 terkirim=217206  laju=26.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:34:37,039 terkirim=217550  laju=34.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:34:47,181 terkirim=217846  laju=29.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:34:57,321 terkirim=218145  laju=29.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:35:07,348 terkirim=218373  laju=22.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:35:17,476 terkirim=218634  laju=25.8 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:35:27,714 terkirim=218884  laju=24.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:35:37,823 terkirim=219114  laju=22.8 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:35:47,836 terkirim=219338  laju=22.4 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:35:57,846 terkirim=219594  laju=25.6 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:36:07,921 terkirim=219816  laju=22.0 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:36:18,265 terkirim=220220  laju=39.1 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:36:28,452 terkirim=220643  laju=41.5 pesan/dtk  rata2=29.3  bad=0
+2026-11-24 16:36:38,866 terkirim=221067  laju=40.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:36:49,097 terkirim=221388  laju=31.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:36:59,225 terkirim=221754  laju=36.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:37:09,245 terkirim=222086  laju=33.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:37:19,339 terkirim=222395  laju=30.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:37:29,428 terkirim=222750  laju=35.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:37:39,542 terkirim=223162  laju=40.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:37:49,781 terkirim=223564  laju=39.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:38:00,092 terkirim=223932  laju=35.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:38:10,232 terkirim=224252  laju=31.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:38:20,688 terkirim=224559  laju=29.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:38:30,725 terkirim=224820  laju=26.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:38:40,747 terkirim=225076  laju=25.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:38:50,844 terkirim=225331  laju=25.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:39:00,881 terkirim=225646  laju=31.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:39:10,885 terkirim=225944  laju=29.8 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:39:21,049 terkirim=226272  laju=32.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:39:24,755 putus (Response ended prematurely) -> reconnect 1s
+2026-11-24 16:39:26,792 terhubung ke EventStreams (resume=True)
+2026-11-24 16:39:31,334 terkirim=226677  laju=39.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:39:41,348 terkirim=226991  laju=31.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:39:51,625 terkirim=227332  laju=33.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:40:01,782 terkirim=227605  laju=26.9 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:40:11,913 terkirim=227894  laju=28.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:40:22,122 terkirim=228242  laju=34.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:40:32,147 terkirim=228573  laju=33.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:40:42,150 terkirim=228865  laju=29.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:40:52,151 terkirim=229193  laju=32.8 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:41:02,332 terkirim=229517  laju=31.8 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:41:12,461 terkirim=229844  laju=32.3 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:41:22,732 terkirim=230177  laju=32.4 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:41:32,803 terkirim=230503  laju=32.4 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:41:42,809 terkirim=230839  laju=33.6 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:41:52,811 terkirim=231142  laju=30.3 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:42:02,924 terkirim=231522  laju=37.6 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:42:12,946 terkirim=231806  laju=28.3 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:42:22,951 terkirim=232129  laju=32.3 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:42:33,298 terkirim=232384  laju=24.6 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:42:43,375 terkirim=232666  laju=28.0 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:42:53,481 terkirim=232966  laju=29.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:43:03,494 terkirim=233244  laju=27.8 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:43:13,878 terkirim=233480  laju=22.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:43:24,092 terkirim=233731  laju=24.6 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:43:34,112 terkirim=233981  laju=25.0 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:43:44,123 terkirim=234278  laju=29.7 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:43:54,455 terkirim=234551  laju=26.4 pesan/dtk  rata2=29.5  bad=0
+2026-11-24 16:44:04,533 terkirim=234785  laju=23.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:44:14,545 terkirim=235007  laju=22.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:44:24,820 terkirim=235266  laju=25.2 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:44:34,833 terkirim=235511  laju=24.5 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:44:44,986 terkirim=235786  laju=27.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:44:55,330 terkirim=236041  laju=24.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:45:05,334 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: connecting to 192.168.100.244:9092 [('192.168.100.244', 9092) IPv4]
+2026-11-24 16:45:05,336 Probing node bootstrap-0 broker version
+2026-11-24 16:45:05,336 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: Connection complete.
+2026-11-24 16:45:05,438 Broker version identified as 2.6.0
+2026-11-24 16:45:05,438 Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-11-24 16:45:05,522 terkirim=236315  laju=26.9 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:45:06,560 terhubung ke EventStreams (resume=False)
+2026-11-24 16:45:06,586 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: connecting to 192.168.100.244:9092 [('192.168.100.244', 9092) IPv4]
+2026-11-24 16:45:06,587 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: Connection complete.
+2026-11-24 16:45:06,587 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connected> [IPv4 ('192.168.100.244', 9092)]>: Closing connection. 
+2026-11-24 16:45:15,564 terkirim=236567  laju=25.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:45:15,597 terkirim=226  laju=22.2 pesan/dtk  rata2=22.2  bad=0
+2026-11-24 16:45:25,656 terkirim=526  laju=29.8 pesan/dtk  rata2=26.0  bad=0
+2026-11-24 16:45:25,769 terkirim=236870  laju=29.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:45:35,661 terkirim=796  laju=27.0 pesan/dtk  rata2=26.3  bad=0
+2026-11-24 16:45:35,833 terkirim=237143  laju=27.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:45:45,684 terkirim=1143  laju=34.6 pesan/dtk  rata2=28.4  bad=0
+2026-11-24 16:45:46,322 terkirim=237488  laju=32.9 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:45:55,692 terkirim=1413  laju=27.0 pesan/dtk  rata2=28.1  bad=0
+2026-11-24 16:45:56,680 terkirim=237781  laju=28.3 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:46:05,831 terkirim=1638  laju=22.2 pesan/dtk  rata2=27.1  bad=0
+2026-11-24 16:46:07,038 terkirim=238013  laju=22.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:46:16,371 terkirim=1873  laju=22.3 pesan/dtk  rata2=26.4  bad=0
+2026-11-24 16:46:17,165 terkirim=238237  laju=22.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:46:26,728 terkirim=2220  laju=33.5 pesan/dtk  rata2=27.3  bad=0
+2026-11-24 16:46:27,281 terkirim=238581  laju=34.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:46:36,777 terkirim=2550  laju=32.8 pesan/dtk  rata2=27.9  bad=0
+2026-11-24 16:46:37,705 terkirim=238922  laju=32.7 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:46:46,781 terkirim=2826  laju=27.6 pesan/dtk  rata2=27.9  bad=0
+2026-11-24 16:46:47,813 terkirim=239189  laju=26.4 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:46:57,180 terkirim=3097  laju=26.1 pesan/dtk  rata2=27.7  bad=0
+2026-11-24 16:46:57,853 terkirim=239460  laju=27.0 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:47:07,196 terkirim=3331  laju=23.4 pesan/dtk  rata2=27.4  bad=0
+2026-11-24 16:47:08,062 terkirim=239691  laju=22.6 pesan/dtk  rata2=29.4  bad=0
+2026-11-24 16:47:10,879 Closing the Kafka producer with 4294967.0 secs timeout.
+2026-11-24 16:47:10,880 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connected> [IPv4 ('192.168.100.244', 9092)]>: Closing connection. 
+2026-11-24 16:47:10,883 SELESAI: 239811 pesan / 8160 dtk = 29.4 pesan/dtk, reconnect=14
+2026-11-24 16:47:17,019 Closing the Kafka producer with 4294967.0 secs timeout.
+2026-11-24 16:47:17,021 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connected> [IPv4 ('192.168.100.244', 9092)]>: Closing connection. 
+2026-11-24 16:47:17,024 SELESAI: 3633 pesan / 132 dtk = 27.6 pesan/dtk, reconnect=0
+2026-11-24 18:37:42,447 Attempting bootstrap to bootstrap-0 at 192.168.100.244:9092 (rack None)
+2026-11-24 18:37:42,447 Initializing connection for node_id bootstrap-0 at 192.168.100.244:9092 (rack=None)
+2026-11-24 18:37:42,448 <KafkaTCPTransport [192.168.100.244:9092<-50571]>: connected to <socket.socket fd=736, family=2, type=1, proto=0, laddr=('192.168.100.244', 50571), raddr=('192.168.100.244', 9092)>
+2026-11-24 18:37:42,453 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-50571] broker_version=unknown (initializing)>: Broker version identified as 4.3
+2026-11-24 18:37:42,453 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-50571] broker_version=(4, 3) (connected)>: Connected
+2026-11-24 18:37:42,459 Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-24 18:37:42,459 Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-24 18:37:42,459 Closing bootstrap connection bootstrap-0
+2026-11-24 18:37:42,459 <KafkaTCPTransport [192.168.100.244:9092<-50571]>: Closing transport
+2026-11-24 18:37:42,459 <KafkaConnection node_id=bootstrap-0 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-24 18:37:42,459 Starting metadata refresh loop
+2026-11-24 18:37:42,460 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-11-24 18:37:42,461 ProducerId set to -1 with epoch -1
+2026-11-24 18:37:42,461 Initializing connection for node_id 1 at 192.168.100.244:9092 (rack=None)
+2026-11-24 18:37:42,465 <KafkaTCPTransport [192.168.100.244:9092<-50572]>: connected to <socket.socket fd=552, family=2, type=1, proto=0, laddr=('192.168.100.244', 50572), raddr=('192.168.100.244', 9092)>
+2026-11-24 18:37:42,472 <KafkaConnection node_id=1 host=[192.168.100.244:9092<-50572] broker_version=(4, 3) (connected)>: Connected
+2026-11-24 18:37:42,585 ProducerId set to 1000 with epoch 0
+2026-11-24 18:37:43,604 terhubung ke EventStreams (resume=False)
+2026-11-24 18:37:43,613 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-24 18:37:52,555 terkirim=391  laju=38.7 pesan/dtk  rata2=38.7  bad=0
+2026-11-24 18:38:02,651 terkirim=779  laju=38.4 pesan/dtk  rata2=38.6  bad=0
+2026-11-24 18:38:12,763 terkirim=1178  laju=39.5 pesan/dtk  rata2=38.9  bad=0
+2026-11-24 18:38:22,942 terkirim=1589  laju=40.4 pesan/dtk  rata2=39.3  bad=0
+2026-11-24 18:38:33,022 terkirim=1885  laju=29.4 pesan/dtk  rata2=37.3  bad=0
+2026-11-24 18:38:43,199 terkirim=2228  laju=33.7 pesan/dtk  rata2=36.7  bad=0
+2026-11-24 18:38:53,207 terkirim=2637  laju=40.9 pesan/dtk  rata2=37.3  bad=0
+2026-11-24 18:39:03,212 terkirim=3030  laju=39.3 pesan/dtk  rata2=37.5  bad=0
+2026-11-24 18:39:13,215 terkirim=3452  laju=42.2 pesan/dtk  rata2=38.0  bad=0
+2026-11-24 18:39:23,351 terkirim=3828  laju=37.1 pesan/dtk  rata2=37.9  bad=0
+2026-11-24 18:39:33,615 terkirim=4162  laju=32.5 pesan/dtk  rata2=37.4  bad=0
+2026-11-24 18:39:43,854 terkirim=4552  laju=38.1 pesan/dtk  rata2=37.5  bad=0
+2026-11-24 18:39:53,859 terkirim=4916  laju=36.4 pesan/dtk  rata2=37.4  bad=0
+2026-11-24 18:40:03,908 terkirim=5259  laju=34.1 pesan/dtk  rata2=37.2  bad=0
+2026-11-24 18:40:13,915 terkirim=5645  laju=38.6 pesan/dtk  rata2=37.3  bad=0
+2026-11-24 18:40:23,978 terkirim=6013  laju=36.6 pesan/dtk  rata2=37.2  bad=0
+2026-11-24 18:40:34,213 terkirim=6400  laju=37.8 pesan/dtk  rata2=37.3  bad=0
+2026-11-24 18:40:44,234 terkirim=6741  laju=34.0 pesan/dtk  rata2=37.1  bad=0
+2026-11-24 18:40:54,331 terkirim=7089  laju=34.5 pesan/dtk  rata2=36.9  bad=0
+2026-11-24 18:41:04,334 terkirim=7501  laju=41.2 pesan/dtk  rata2=37.2  bad=0
+2026-11-24 18:41:14,423 terkirim=7910  laju=40.5 pesan/dtk  rata2=37.3  bad=0
+2026-11-24 18:41:24,426 terkirim=8299  laju=38.9 pesan/dtk  rata2=37.4  bad=0
+2026-11-24 18:41:34,509 terkirim=8667  laju=36.5 pesan/dtk  rata2=37.3  bad=0
+2026-11-24 18:41:44,986 terkirim=9146  laju=45.7 pesan/dtk  rata2=37.7  bad=0
+2026-11-24 18:41:55,254 terkirim=9691  laju=53.1 pesan/dtk  rata2=38.3  bad=0
+2026-11-24 18:42:05,535 terkirim=10190  laju=48.5 pesan/dtk  rata2=38.7  bad=0
+2026-11-24 18:42:15,795 terkirim=10664  laju=46.2 pesan/dtk  rata2=39.0  bad=0
+2026-11-24 18:42:26,019 terkirim=11273  laju=59.6 pesan/dtk  rata2=39.8  bad=0
+2026-11-24 18:42:36,175 terkirim=11673  laju=39.4 pesan/dtk  rata2=39.7  bad=0
+2026-11-24 18:42:43,628 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-24 18:42:46,178 terkirim=11956  laju=28.3 pesan/dtk  rata2=39.4  bad=0
+2026-11-24 18:42:56,223 terkirim=12350  laju=39.2 pesan/dtk  rata2=39.4  bad=0
+2026-11-24 18:43:06,574 terkirim=12741  laju=37.8 pesan/dtk  rata2=39.3  bad=0
+2026-11-24 18:43:16,621 terkirim=13092  laju=34.9 pesan/dtk  rata2=39.2  bad=0
+2026-11-24 18:43:26,703 terkirim=13457  laju=36.2 pesan/dtk  rata2=39.1  bad=0
+2026-11-24 18:43:36,709 terkirim=13911  laju=45.4 pesan/dtk  rata2=39.3  bad=0
+2026-11-24 18:43:46,737 terkirim=14310  laju=39.8 pesan/dtk  rata2=39.3  bad=0
+2026-11-24 18:43:56,862 terkirim=14724  laju=40.9 pesan/dtk  rata2=39.3  bad=0
+2026-11-24 18:44:07,061 terkirim=15195  laju=46.2 pesan/dtk  rata2=39.5  bad=0
+2026-11-24 18:44:17,068 terkirim=15610  laju=41.5 pesan/dtk  rata2=39.6  bad=0
+2026-11-24 18:44:27,074 terkirim=15990  laju=38.0 pesan/dtk  rata2=39.5  bad=0
+2026-11-24 18:44:37,090 terkirim=16338  laju=34.7 pesan/dtk  rata2=39.4  bad=0
+2026-11-24 18:44:47,092 terkirim=16734  laju=39.6 pesan/dtk  rata2=39.4  bad=0
+2026-11-24 18:44:57,777 terkirim=17103  laju=34.5 pesan/dtk  rata2=39.3  bad=0
+2026-11-24 18:45:07,780 terkirim=17668  laju=56.5 pesan/dtk  rata2=39.7  bad=0
+2026-11-24 18:45:17,865 terkirim=18212  laju=53.9 pesan/dtk  rata2=40.0  bad=0
+2026-11-24 18:45:27,871 terkirim=18652  laju=44.0 pesan/dtk  rata2=40.1  bad=0
+2026-11-24 18:45:37,954 terkirim=19062  laju=40.7 pesan/dtk  rata2=40.1  bad=0
+2026-11-24 18:45:47,955 terkirim=19457  laju=39.5 pesan/dtk  rata2=40.1  bad=0
+2026-11-24 18:45:58,022 terkirim=19794  laju=33.5 pesan/dtk  rata2=39.9  bad=0
+2026-11-24 18:46:08,023 terkirim=20204  laju=41.0 pesan/dtk  rata2=40.0  bad=0
+2026-11-24 18:46:18,031 terkirim=20655  laju=45.1 pesan/dtk  rata2=40.1  bad=0
+2026-11-24 18:46:28,220 terkirim=21106  laju=44.3 pesan/dtk  rata2=40.1  bad=0
+2026-11-24 18:46:38,409 terkirim=21539  laju=42.5 pesan/dtk  rata2=40.2  bad=0
+2026-11-24 18:46:48,418 terkirim=22012  laju=47.3 pesan/dtk  rata2=40.3  bad=0
+2026-11-24 18:46:58,526 terkirim=22395  laju=37.9 pesan/dtk  rata2=40.3  bad=0
+2026-11-24 18:47:08,537 terkirim=22769  laju=37.4 pesan/dtk  rata2=40.2  bad=0
+2026-11-24 18:47:18,546 terkirim=23273  laju=50.4 pesan/dtk  rata2=40.4  bad=0
+2026-11-24 18:47:28,611 terkirim=23716  laju=44.0 pesan/dtk  rata2=40.5  bad=0
+2026-11-24 18:47:38,621 terkirim=24046  laju=33.0 pesan/dtk  rata2=40.3  bad=0
+2026-11-24 18:47:42,926 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-11-24 18:47:42,928 <KafkaTCPTransport [192.168.100.244:9092<-50572]>: Closing transport
+2026-11-24 18:47:42,928 <KafkaConnection node_id=1 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-24 18:47:42,929 Stopping metadata refresh loop
+2026-11-24 18:47:42,930 SELESAI: 24252 pesan / 600 dtk = 40.4 pesan/dtk, reconnect=0
+2026-11-25 18:58:28,120 Attempting bootstrap to bootstrap-0 at 192.168.100.244:9092 (rack None)
+2026-11-25 18:58:28,121 Initializing connection for node_id bootstrap-0 at 192.168.100.244:9092 (rack=None)
+2026-11-25 18:58:28,122 <KafkaTCPTransport [192.168.100.244:9092<-58544]>: connected to <socket.socket fd=588, family=2, type=1, proto=0, laddr=('192.168.100.244', 58544), raddr=('192.168.100.244', 9092)>
+2026-11-25 18:58:28,126 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-58544] broker_version=unknown (initializing)>: Broker version identified as 4.3
+2026-11-25 18:58:28,127 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-58544] broker_version=(4, 3) (connected)>: Connected
+2026-11-25 18:58:28,133 Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-25 18:58:28,133 Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-25 18:58:28,133 Closing bootstrap connection bootstrap-0
+2026-11-25 18:58:28,133 <KafkaTCPTransport [192.168.100.244:9092<-58544]>: Closing transport
+2026-11-25 18:58:28,133 <KafkaConnection node_id=bootstrap-0 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-25 18:58:28,133 Starting metadata refresh loop
+2026-11-25 18:58:28,133 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-11-25 18:58:28,134 ProducerId set to -1 with epoch -1
+2026-11-25 18:58:28,135 Initializing connection for node_id 1 at 192.168.100.244:9092 (rack=None)
+2026-11-25 18:58:28,137 <KafkaTCPTransport [192.168.100.244:9092<-58545]>: connected to <socket.socket fd=560, family=2, type=1, proto=0, laddr=('192.168.100.244', 58545), raddr=('192.168.100.244', 9092)>
+2026-11-25 18:58:28,145 <KafkaConnection node_id=1 host=[192.168.100.244:9092<-58545] broker_version=(4, 3) (connected)>: Connected
+2026-11-25 18:58:28,260 ProducerId set to 2000 with epoch 0
+2026-11-25 18:58:29,439 terhubung ke EventStreams (resume=False)
+2026-11-25 18:58:29,480 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-25 18:58:38,447 terkirim=273  laju=26.5 pesan/dtk  rata2=26.5  bad=0
+2026-11-25 18:58:48,638 terkirim=680  laju=39.9 pesan/dtk  rata2=33.2  bad=0
+2026-11-25 18:58:58,803 terkirim=1102  laju=41.5 pesan/dtk  rata2=35.9  bad=0
+2026-11-25 18:59:08,962 terkirim=1557  laju=44.8 pesan/dtk  rata2=38.1  bad=0
+2026-11-25 18:59:19,093 terkirim=1963  laju=40.1 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 18:59:29,245 terkirim=2402  laju=43.2 pesan/dtk  rata2=39.3  bad=0
+2026-11-25 18:59:39,773 terkirim=2785  laju=36.4 pesan/dtk  rata2=38.9  bad=0
+2026-11-25 18:59:50,151 terkirim=3351  laju=54.5 pesan/dtk  rata2=40.9  bad=0
+2026-11-25 19:00:00,243 terkirim=3817  laju=46.2 pesan/dtk  rata2=41.4  bad=0
+2026-11-25 19:00:10,461 terkirim=4228  laju=40.2 pesan/dtk  rata2=41.3  bad=0
+2026-11-25 19:00:20,463 terkirim=4641  laju=41.3 pesan/dtk  rata2=41.3  bad=0
+2026-11-25 19:00:30,597 terkirim=5041  laju=39.5 pesan/dtk  rata2=41.2  bad=0
+2026-11-25 19:00:40,923 terkirim=5469  laju=41.5 pesan/dtk  rata2=41.2  bad=0
+2026-11-25 19:00:51,278 terkirim=5836  laju=35.4 pesan/dtk  rata2=40.8  bad=0
+2026-11-25 19:01:01,324 terkirim=6251  laju=41.3 pesan/dtk  rata2=40.8  bad=0
+2026-11-25 19:01:11,452 terkirim=6725  laju=46.8 pesan/dtk  rata2=41.2  bad=0
+2026-11-25 19:01:21,649 terkirim=7275  laju=53.9 pesan/dtk  rata2=41.9  bad=0
+2026-11-25 19:01:31,992 terkirim=7756  laju=46.5 pesan/dtk  rata2=42.2  bad=0
+2026-11-25 19:01:41,994 terkirim=8189  laju=43.3 pesan/dtk  rata2=42.2  bad=0
+2026-11-25 19:01:52,192 terkirim=8582  laju=38.5 pesan/dtk  rata2=42.1  bad=0
+2026-11-25 19:02:02,530 terkirim=8976  laju=38.1 pesan/dtk  rata2=41.9  bad=0
+2026-11-25 19:02:12,855 terkirim=9377  laju=38.8 pesan/dtk  rata2=41.7  bad=0
+2026-11-25 19:02:23,158 terkirim=9755  laju=36.7 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:02:33,517 terkirim=10173  laju=40.4 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:02:43,587 terkirim=10630  laju=45.4 pesan/dtk  rata2=41.6  bad=0
+2026-11-25 19:02:53,734 terkirim=11023  laju=38.7 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:03:03,745 terkirim=11465  laju=44.1 pesan/dtk  rata2=41.6  bad=0
+2026-11-25 19:03:13,856 terkirim=11858  laju=38.9 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:03:24,169 terkirim=12343  laju=47.0 pesan/dtk  rata2=41.7  bad=0
+2026-11-25 19:03:29,495 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-25 19:03:34,521 terkirim=12854  laju=49.4 pesan/dtk  rata2=42.0  bad=0
+2026-11-25 19:03:44,766 terkirim=13238  laju=37.5 pesan/dtk  rata2=41.8  bad=0
+2026-11-25 19:03:54,956 terkirim=13567  laju=32.3 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:04:05,464 terkirim=13881  laju=29.9 pesan/dtk  rata2=41.1  bad=0
+2026-11-25 19:04:15,855 terkirim=14192  laju=29.9 pesan/dtk  rata2=40.8  bad=0
+2026-11-25 19:04:26,012 terkirim=14465  laju=26.9 pesan/dtk  rata2=40.4  bad=0
+2026-11-25 19:04:36,016 terkirim=14755  laju=29.0 pesan/dtk  rata2=40.1  bad=0
+2026-11-25 19:04:46,288 terkirim=15012  laju=25.0 pesan/dtk  rata2=39.7  bad=0
+2026-11-25 19:04:56,292 terkirim=15317  laju=30.5 pesan/dtk  rata2=39.5  bad=0
+2026-11-25 19:05:06,418 terkirim=15591  laju=27.1 pesan/dtk  rata2=39.1  bad=0
+2026-11-25 19:05:16,615 terkirim=15837  laju=24.1 pesan/dtk  rata2=38.8  bad=0
+2026-11-25 19:05:26,617 terkirim=16126  laju=28.9 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:05:36,622 terkirim=16505  laju=37.9 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:05:46,760 terkirim=16893  laju=38.3 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:05:56,850 terkirim=17323  laju=42.6 pesan/dtk  rata2=38.6  bad=0
+2026-11-25 19:06:07,373 terkirim=17684  laju=34.3 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:06:17,535 terkirim=17963  laju=27.5 pesan/dtk  rata2=38.3  bad=0
+2026-11-25 19:06:27,718 terkirim=18291  laju=32.2 pesan/dtk  rata2=38.1  bad=0
+2026-11-25 19:06:38,387 terkirim=18569  laju=26.1 pesan/dtk  rata2=37.9  bad=0
+2026-11-25 19:06:48,670 terkirim=18893  laju=31.5 pesan/dtk  rata2=37.7  bad=0
+2026-11-25 19:06:58,671 terkirim=19184  laju=29.1 pesan/dtk  rata2=37.6  bad=0
+2026-11-25 19:07:08,902 terkirim=19436  laju=24.6 pesan/dtk  rata2=37.3  bad=0
+2026-11-25 19:07:18,903 terkirim=19673  laju=23.7 pesan/dtk  rata2=37.1  bad=0
+2026-11-25 19:07:29,362 terkirim=19936  laju=25.1 pesan/dtk  rata2=36.8  bad=0
+2026-11-25 19:07:39,761 terkirim=20153  laju=20.9 pesan/dtk  rata2=36.5  bad=0
+2026-11-25 19:07:49,764 terkirim=20422  laju=26.9 pesan/dtk  rata2=36.4  bad=0
+2026-11-25 19:07:59,882 terkirim=20648  laju=22.3 pesan/dtk  rata2=36.1  bad=0
+2026-11-25 19:08:10,624 terkirim=20910  laju=24.4 pesan/dtk  rata2=35.9  bad=0
+2026-11-25 19:08:20,960 terkirim=21185  laju=26.6 pesan/dtk  rata2=35.7  bad=0
+2026-11-25 19:08:28,306 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-11-25 19:08:28,307 <KafkaTCPTransport [192.168.100.244:9092<-58545]>: Closing transport
+2026-11-25 19:08:28,307 <KafkaConnection node_id=1 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-25 19:08:28,307 Stopping metadata refresh loop
+2026-11-25 19:08:28,308 SELESAI: 21337 pesan / 600 dtk = 35.6 pesan/dtk, reconnect=0
+2026-11-25 19:31:34,653 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: connecting to 192.168.100.244:9092 [('192.168.100.244', 9092) IPv4]
+2026-11-25 19:31:34,654 Probing node bootstrap-0 broker version
+2026-11-25 19:31:34,654 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: Connection complete.
+2026-11-25 19:31:34,757 Broker version identified as 2.6.0
+2026-11-25 19:31:34,757 Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-11-25 19:31:35,947 terhubung ke EventStreams (resume=False)
+2026-11-25 19:31:36,130 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: connecting to 192.168.100.244:9092 [('192.168.100.244', 9092) IPv4]
+2026-11-25 19:31:36,131 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connecting> [IPv4 ('192.168.100.244', 9092)]>: Connection complete.
+2026-11-25 19:31:36,132 <BrokerConnection node_id=bootstrap-0 host=192.168.100.244:9092 <connected> [IPv4 ('192.168.100.244', 9092)]>: Closing connection. 
+2026-11-25 19:31:44,882 terkirim=326  laju=32.2 pesan/dtk  rata2=32.2  bad=0
+2026-11-25 19:31:54,996 terkirim=579  laju=25.0 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:32:05,497 terkirim=850  laju=25.8 pesan/dtk  rata2=27.7  bad=0
+2026-11-25 19:32:15,593 terkirim=1119  laju=26.6 pesan/dtk  rata2=27.4  bad=0
+2026-11-25 19:32:25,627 terkirim=1369  laju=24.9 pesan/dtk  rata2=26.9  bad=0
+2026-11-25 19:32:35,689 terkirim=1679  laju=30.8 pesan/dtk  rata2=27.6  bad=0
+2026-11-25 19:32:46,703 terkirim=1992  laju=28.4 pesan/dtk  rata2=27.7  bad=0
+2026-11-25 19:32:56,958 terkirim=2214  laju=21.6 pesan/dtk  rata2=26.9  bad=0
+2026-11-25 19:33:07,010 terkirim=2483  laju=26.8 pesan/dtk  rata2=26.9  bad=0
+2026-11-25 19:33:17,457 terkirim=2776  laju=28.0 pesan/dtk  rata2=27.0  bad=0
+2026-11-25 19:33:27,961 terkirim=3079  laju=28.8 pesan/dtk  rata2=27.2  bad=0
+2026-11-25 19:33:37,967 terkirim=3442  laju=36.3 pesan/dtk  rata2=27.9  bad=0
+2026-11-25 19:33:48,002 terkirim=3704  laju=26.1 pesan/dtk  rata2=27.8  bad=0
+2026-11-25 19:33:58,695 terkirim=3999  laju=27.6 pesan/dtk  rata2=27.8  bad=0
+2026-11-25 19:34:08,717 terkirim=4290  laju=29.0 pesan/dtk  rata2=27.9  bad=0
+2026-11-25 19:34:18,895 terkirim=4601  laju=30.6 pesan/dtk  rata2=28.0  bad=0
+2026-11-25 19:34:28,926 terkirim=4928  laju=32.6 pesan/dtk  rata2=28.3  bad=0
+2026-11-25 19:34:38,934 terkirim=5249  laju=32.1 pesan/dtk  rata2=28.5  bad=0
+2026-11-25 19:34:49,106 terkirim=5538  laju=28.4 pesan/dtk  rata2=28.5  bad=0
+2026-11-25 19:34:59,408 terkirim=5836  laju=28.9 pesan/dtk  rata2=28.5  bad=0
+2026-11-25 19:35:09,413 terkirim=6146  laju=31.0 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:35:19,626 terkirim=6422  laju=27.0 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:35:29,627 terkirim=6719  laju=29.7 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:35:40,064 terkirim=7063  laju=33.0 pesan/dtk  rata2=28.8  bad=0
+2026-11-25 19:35:50,156 terkirim=7340  laju=27.4 pesan/dtk  rata2=28.7  bad=0
+2026-11-25 19:36:00,418 terkirim=7598  laju=25.1 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:36:10,428 terkirim=7873  laju=27.5 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:36:20,762 terkirim=8183  laju=30.0 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:36:30,763 terkirim=8439  laju=25.6 pesan/dtk  rata2=28.5  bad=0
+2026-11-25 19:36:40,897 terkirim=8750  laju=30.7 pesan/dtk  rata2=28.6  bad=0
+2026-11-25 19:36:51,299 terkirim=9146  laju=38.1 pesan/dtk  rata2=28.9  bad=0
+2026-11-25 19:37:01,506 terkirim=9517  laju=36.3 pesan/dtk  rata2=29.1  bad=0
+2026-11-25 19:37:11,708 terkirim=9860  laju=33.6 pesan/dtk  rata2=29.3  bad=0
+2026-11-25 19:37:21,817 terkirim=10131  laju=26.8 pesan/dtk  rata2=29.2  bad=0
+2026-11-25 19:37:31,996 terkirim=10405  laju=26.9 pesan/dtk  rata2=29.1  bad=0
+2026-11-25 19:37:42,321 terkirim=10787  laju=37.0 pesan/dtk  rata2=29.3  bad=0
+2026-11-25 19:37:52,698 terkirim=11084  laju=28.6 pesan/dtk  rata2=29.3  bad=0
+2026-11-25 19:38:03,315 terkirim=11394  laju=29.2 pesan/dtk  rata2=29.3  bad=0
+2026-11-25 19:38:13,358 terkirim=11736  laju=34.1 pesan/dtk  rata2=29.4  bad=0
+2026-11-25 19:38:23,662 terkirim=12087  laju=34.1 pesan/dtk  rata2=29.6  bad=0
+2026-11-25 19:38:33,957 terkirim=12370  laju=27.5 pesan/dtk  rata2=29.5  bad=0
+2026-11-25 19:38:44,157 terkirim=12720  laju=34.3 pesan/dtk  rata2=29.6  bad=0
+2026-11-25 19:38:54,224 terkirim=13063  laju=34.1 pesan/dtk  rata2=29.7  bad=0
+2026-11-25 19:39:04,894 terkirim=13413  laju=32.8 pesan/dtk  rata2=29.8  bad=0
+2026-11-25 19:39:14,897 terkirim=13711  laju=29.8 pesan/dtk  rata2=29.8  bad=0
+2026-11-25 19:39:25,482 terkirim=14044  laju=31.5 pesan/dtk  rata2=29.8  bad=0
+2026-11-25 19:39:35,572 terkirim=14360  laju=31.3 pesan/dtk  rata2=29.9  bad=0
+2026-11-25 19:39:45,665 terkirim=14633  laju=27.0 pesan/dtk  rata2=29.8  bad=0
+2026-11-25 19:39:55,793 terkirim=14892  laju=25.6 pesan/dtk  rata2=29.7  bad=0
+2026-11-25 19:40:05,928 terkirim=15154  laju=25.9 pesan/dtk  rata2=29.6  bad=0
+2026-11-25 19:40:16,199 terkirim=15485  laju=32.2 pesan/dtk  rata2=29.7  bad=0
+2026-11-25 19:40:26,328 terkirim=15840  laju=35.0 pesan/dtk  rata2=29.8  bad=0
+2026-11-25 19:40:36,999 terkirim=16155  laju=29.5 pesan/dtk  rata2=29.8  bad=0
+2026-11-25 19:40:47,196 terkirim=16509  laju=34.7 pesan/dtk  rata2=29.9  bad=0
+2026-11-25 19:40:57,202 terkirim=16816  laju=30.7 pesan/dtk  rata2=29.9  bad=0
+2026-11-25 19:41:07,316 terkirim=17168  laju=34.8 pesan/dtk  rata2=30.0  bad=0
+2026-11-25 19:41:17,509 terkirim=17478  laju=30.4 pesan/dtk  rata2=30.0  bad=0
+2026-11-25 19:41:27,965 terkirim=17789  laju=29.7 pesan/dtk  rata2=30.0  bad=0
+2026-11-25 19:41:38,326 terkirim=18097  laju=29.7 pesan/dtk  rata2=30.0  bad=0
+2026-11-25 19:41:48,420 terkirim=18459  laju=35.9 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:41:58,432 terkirim=18783  laju=32.4 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:42:08,713 terkirim=19122  laju=33.0 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:42:19,271 terkirim=19428  laju=29.0 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:42:29,379 terkirim=19739  laju=30.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:42:39,727 terkirim=20059  laju=30.9 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:42:50,031 terkirim=20383  laju=31.4 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:43:00,043 terkirim=20709  laju=32.6 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:43:10,273 terkirim=20980  laju=26.5 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:43:20,389 terkirim=21291  laju=30.7 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:43:22,175 putus (Response ended prematurely) -> reconnect 1s
+2026-11-25 19:43:24,226 terhubung ke EventStreams (resume=True)
+2026-11-25 19:43:30,517 terkirim=21540  laju=24.6 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:43:40,668 terkirim=21894  laju=34.9 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:43:50,996 terkirim=22243  laju=33.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:44:01,003 terkirim=22561  laju=31.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:44:11,335 terkirim=22827  laju=25.7 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:44:21,405 terkirim=23162  laju=33.3 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:44:31,846 terkirim=23412  laju=23.9 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:44:41,863 terkirim=23690  laju=27.8 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:44:52,306 terkirim=23982  laju=28.0 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:45:02,445 terkirim=24290  laju=30.4 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:45:12,449 terkirim=24549  laju=25.9 pesan/dtk  rata2=30.0  bad=0
+2026-11-25 19:45:22,514 terkirim=24834  laju=28.3 pesan/dtk  rata2=30.0  bad=0
+2026-11-25 19:45:32,517 terkirim=25201  laju=36.7 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:45:42,521 terkirim=25589  laju=38.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:45:52,527 terkirim=25947  laju=35.8 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:46:02,812 terkirim=26273  laju=31.7 pesan/dtk  rata2=30.3  bad=0
+2026-11-25 19:46:12,814 terkirim=26562  laju=28.9 pesan/dtk  rata2=30.3  bad=0
+2026-11-25 19:46:23,151 terkirim=26843  laju=27.2 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:46:33,377 terkirim=27116  laju=26.7 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:46:43,908 terkirim=27402  laju=27.2 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:46:53,949 terkirim=27698  laju=29.5 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:47:04,284 terkirim=28004  laju=29.6 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:47:10,162 putus (Response ended prematurely) -> reconnect 1s
+2026-11-25 19:47:12,198 terhubung ke EventStreams (resume=True)
+2026-11-25 19:47:14,286 terkirim=28300  laju=29.6 pesan/dtk  rata2=30.1  bad=0
+2026-11-25 19:47:24,376 terkirim=28709  laju=40.5 pesan/dtk  rata2=30.2  bad=0
+2026-11-25 19:47:34,441 terkirim=29107  laju=39.5 pesan/dtk  rata2=30.3  bad=0
+2026-11-25 19:47:44,675 terkirim=29503  laju=38.7 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:47:55,180 terkirim=29835  laju=31.6 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:48:05,221 terkirim=30126  laju=29.0 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:48:15,243 terkirim=30422  laju=29.5 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:48:25,252 terkirim=30748  laju=32.6 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:48:35,391 terkirim=31093  laju=34.0 pesan/dtk  rata2=30.5  bad=0
+2026-11-25 19:48:45,631 terkirim=31341  laju=24.2 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:48:55,713 terkirim=31631  laju=28.8 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:49:05,810 terkirim=31968  laju=33.4 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:49:15,828 terkirim=32236  laju=26.8 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:49:25,838 terkirim=32556  laju=32.0 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:49:36,085 terkirim=32880  laju=31.6 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:49:46,335 terkirim=33237  laju=34.8 pesan/dtk  rata2=30.4  bad=0
+2026-11-25 19:49:56,876 terkirim=33589  laju=33.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-25 19:50:07,382 terkirim=33937  laju=33.1 pesan/dtk  rata2=30.5  bad=0
+2026-11-25 19:50:17,492 terkirim=34273  laju=33.2 pesan/dtk  rata2=30.5  bad=0
+2026-11-25 19:50:28,000 terkirim=34598  laju=30.9 pesan/dtk  rata2=30.5  bad=0
+2026-11-25 19:50:38,526 terkirim=34907  laju=29.4 pesan/dtk  rata2=30.5  bad=0
+2026-11-25 19:50:48,533 terkirim=35306  laju=39.9 pesan/dtk  rata2=30.6  bad=0
+2026-11-25 19:50:58,609 terkirim=35596  laju=28.8 pesan/dtk  rata2=30.6  bad=0
+2026-11-25 19:51:09,105 terkirim=35973  laju=35.9 pesan/dtk  rata2=30.6  bad=0
+2026-11-25 19:51:19,253 terkirim=36375  laju=39.6 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:51:29,525 terkirim=36627  laju=24.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:51:39,538 terkirim=36986  laju=35.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:51:49,639 terkirim=37295  laju=30.6 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:51:54,456 putus (Response ended prematurely) -> reconnect 1s
+2026-11-25 19:51:56,492 terhubung ke EventStreams (resume=True)
+2026-11-25 19:51:59,642 terkirim=37605  laju=31.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:52:09,726 terkirim=37899  laju=29.2 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:52:19,973 terkirim=38326  laju=41.7 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:52:30,033 terkirim=38647  laju=31.9 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:52:40,120 terkirim=39001  laju=35.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:52:50,141 terkirim=39303  laju=30.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:53:00,676 terkirim=39644  laju=32.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:53:10,709 terkirim=39936  laju=29.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:53:21,044 terkirim=40271  laju=32.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:53:31,062 terkirim=40529  laju=25.8 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:53:41,175 terkirim=40785  laju=25.3 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:53:51,177 terkirim=41095  laju=31.0 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:54:01,189 terkirim=41436  laju=34.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:54:11,392 terkirim=41767  laju=32.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:54:21,581 terkirim=42067  laju=29.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:54:31,629 terkirim=42338  laju=27.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:54:41,821 terkirim=42645  laju=30.1 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:54:52,093 terkirim=42940  laju=28.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:55:02,145 terkirim=43294  laju=35.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:55:12,166 terkirim=43686  laju=39.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:55:22,346 terkirim=44015  laju=32.3 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:55:32,346 terkirim=44316  laju=30.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:55:42,568 terkirim=44626  laju=30.3 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:55:52,570 terkirim=45017  laju=39.1 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:56:02,773 terkirim=45341  laju=31.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:56:13,258 terkirim=45693  laju=33.6 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:56:14,592 putus (Response ended prematurely) -> reconnect 1s
+2026-11-25 19:56:16,632 terhubung ke EventStreams (resume=True)
+2026-11-25 19:56:23,282 terkirim=45998  laju=30.4 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:56:33,327 terkirim=46335  laju=33.5 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:56:43,423 terkirim=46672  laju=33.4 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:56:53,446 terkirim=46973  laju=30.0 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:57:03,545 terkirim=47250  laju=27.4 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:57:13,853 terkirim=47533  laju=27.5 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:57:23,922 terkirim=47781  laju=24.6 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:57:34,124 terkirim=48127  laju=33.9 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:57:44,347 terkirim=48469  laju=33.5 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:57:54,622 terkirim=48756  laju=27.9 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 19:58:04,633 terkirim=49032  laju=27.6 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:58:14,859 terkirim=49342  laju=30.3 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:58:25,321 terkirim=49669  laju=31.3 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:58:35,962 terkirim=49911  laju=22.7 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:58:46,163 terkirim=50235  laju=31.8 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:58:56,206 terkirim=50478  laju=24.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 19:59:06,268 terkirim=50742  laju=26.2 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:59:16,370 terkirim=51072  laju=32.7 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:59:26,719 terkirim=51365  laju=28.3 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:59:37,162 terkirim=51701  laju=32.2 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:59:47,781 terkirim=52018  laju=29.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 19:59:57,821 terkirim=52297  laju=27.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:00:07,915 terkirim=52629  laju=32.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:00:17,934 terkirim=52926  laju=29.6 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:00:28,269 terkirim=53235  laju=29.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:00:38,286 terkirim=53570  laju=33.4 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:00:49,017 terkirim=53869  laju=27.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:00:59,022 terkirim=54197  laju=32.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:01:09,542 terkirim=54505  laju=29.3 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:01:19,661 terkirim=54819  laju=31.0 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:01:30,166 terkirim=55118  laju=28.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:01:40,260 terkirim=55420  laju=29.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:01:50,341 terkirim=55809  laju=38.6 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:02:00,352 terkirim=56220  laju=41.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:02:10,353 terkirim=56584  laju=36.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:02:20,975 terkirim=56906  laju=30.3 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:02:31,001 terkirim=57198  laju=29.1 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:02:41,097 terkirim=57449  laju=24.9 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:02:51,806 terkirim=57769  laju=29.9 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:03:02,110 terkirim=58056  laju=27.9 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:03:12,110 terkirim=58365  laju=30.9 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:03:22,221 terkirim=58703  laju=33.4 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:03:32,407 terkirim=59022  laju=31.3 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:03:42,426 terkirim=59284  laju=26.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:03:52,509 terkirim=59585  laju=29.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:04:02,559 terkirim=59842  laju=25.6 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:04:12,626 terkirim=60113  laju=26.9 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:04:23,338 terkirim=60411  laju=27.8 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:04:33,687 terkirim=60713  laju=29.2 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:04:43,713 terkirim=61109  laju=39.5 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:04:53,921 terkirim=61468  laju=35.2 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:05:03,988 terkirim=61792  laju=32.2 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:05:13,991 terkirim=62086  laju=29.4 pesan/dtk  rata2=30.7  bad=0
+2026-11-25 20:05:24,665 terkirim=62470  laju=36.0 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:05:34,705 terkirim=62837  laju=36.6 pesan/dtk  rata2=30.8  bad=0
+2026-11-25 20:05:44,851 terkirim=63291  laju=44.7 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:05:54,877 terkirim=63773  laju=48.1 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:06:05,137 terkirim=64082  laju=30.1 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:06:15,137 terkirim=64348  laju=26.6 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:06:25,605 terkirim=64618  laju=25.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:06:35,776 terkirim=64982  laju=35.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:06:46,094 terkirim=65288  laju=29.7 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:06:57,121 terkirim=65628  laju=30.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:07:02,389 putus (Response ended prematurely) -> reconnect 1s
+2026-11-25 20:07:04,389 terhubung ke EventStreams (resume=True)
+2026-11-25 20:07:07,691 terkirim=65975  laju=32.8 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:07:17,873 terkirim=66292  laju=31.1 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:07:28,207 terkirim=66608  laju=30.6 pesan/dtk  rata2=30.9  bad=0
+2026-11-25 20:07:38,263 terkirim=67029  laju=41.9 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:07:48,287 terkirim=67339  laju=30.9 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:07:58,334 terkirim=67671  laju=33.0 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:08:08,621 terkirim=68041  laju=36.0 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:08:18,627 terkirim=68360  laju=31.9 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:08:28,945 terkirim=68697  laju=32.7 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:08:38,948 terkirim=69010  laju=31.3 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:08:49,579 terkirim=69313  laju=28.5 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:08:59,754 terkirim=69626  laju=30.8 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:09:10,239 terkirim=69942  laju=30.1 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:09:20,339 terkirim=70290  laju=34.5 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:09:30,518 terkirim=70586  laju=29.1 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:09:40,524 terkirim=70896  laju=31.0 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:09:50,530 terkirim=71167  laju=27.1 pesan/dtk  rata2=31.0  bad=0
+2026-11-25 20:09:55,838 Closing the Kafka producer with 4294967.0 secs timeout.
+2026-11-25 20:09:55,840 <BrokerConnection node_id=1 host=192.168.100.244:9092 <connected> [IPv4 ('192.168.100.244', 9092)]>: Closing connection. 
+2026-11-25 20:09:55,841 SELESAI: 71332 pesan / 2301 dtk = 31.0 pesan/dtk, reconnect=5

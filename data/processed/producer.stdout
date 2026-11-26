@@ -1,0 +1,87 @@
+C:\BigData\projects\UTS-1\src\producer.py:96: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  main()
+C:\BigData\projects\UTS-1\src\producer.py:96: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  main()
+2026-11-25 18:58:28,120 Attempting bootstrap to bootstrap-0 at 192.168.100.244:9092 (rack None)
+2026-11-25 18:58:28,121 Initializing connection for node_id bootstrap-0 at 192.168.100.244:9092 (rack=None)
+2026-11-25 18:58:28,122 <KafkaTCPTransport [192.168.100.244:9092<-58544]>: connected to <socket.socket fd=588, family=2, type=1, proto=0, laddr=('192.168.100.244', 58544), raddr=('192.168.100.244', 9092)>
+2026-11-25 18:58:28,126 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-58544] broker_version=unknown (initializing)>: Broker version identified as 4.3
+2026-11-25 18:58:28,127 <KafkaConnection node_id=bootstrap-0 host=[192.168.100.244:9092<-58544] broker_version=(4, 3) (connected)>: Connected
+2026-11-25 18:58:28,133 Updated metadata: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-25 18:58:28,133 Bootstrap complete: ClusterMetadata(brokers: 1, topics: 0, coordinators: 0)
+2026-11-25 18:58:28,133 Closing bootstrap connection bootstrap-0
+2026-11-25 18:58:28,133 <KafkaTCPTransport [192.168.100.244:9092<-58544]>: Closing transport
+2026-11-25 18:58:28,133 <KafkaConnection node_id=bootstrap-0 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-25 18:58:28,133 Starting metadata refresh loop
+2026-11-25 18:58:28,133 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-11-25 18:58:28,134 ProducerId set to -1 with epoch -1
+2026-11-25 18:58:28,135 Initializing connection for node_id 1 at 192.168.100.244:9092 (rack=None)
+2026-11-25 18:58:28,137 <KafkaTCPTransport [192.168.100.244:9092<-58545]>: connected to <socket.socket fd=560, family=2, type=1, proto=0, laddr=('192.168.100.244', 58545), raddr=('192.168.100.244', 9092)>
+2026-11-25 18:58:28,145 <KafkaConnection node_id=1 host=[192.168.100.244:9092<-58545] broker_version=(4, 3) (connected)>: Connected
+2026-11-25 18:58:28,260 ProducerId set to 2000 with epoch 0
+2026-11-25 18:58:29,439 terhubung ke EventStreams (resume=False)
+2026-11-25 18:58:29,480 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-25 18:58:38,447 terkirim=273  laju=26.5 pesan/dtk  rata2=26.5  bad=0
+2026-11-25 18:58:48,638 terkirim=680  laju=39.9 pesan/dtk  rata2=33.2  bad=0
+2026-11-25 18:58:58,803 terkirim=1102  laju=41.5 pesan/dtk  rata2=35.9  bad=0
+2026-11-25 18:59:08,962 terkirim=1557  laju=44.8 pesan/dtk  rata2=38.1  bad=0
+2026-11-25 18:59:19,093 terkirim=1963  laju=40.1 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 18:59:29,245 terkirim=2402  laju=43.2 pesan/dtk  rata2=39.3  bad=0
+2026-11-25 18:59:39,773 terkirim=2785  laju=36.4 pesan/dtk  rata2=38.9  bad=0
+2026-11-25 18:59:50,151 terkirim=3351  laju=54.5 pesan/dtk  rata2=40.9  bad=0
+2026-11-25 19:00:00,243 terkirim=3817  laju=46.2 pesan/dtk  rata2=41.4  bad=0
+2026-11-25 19:00:10,461 terkirim=4228  laju=40.2 pesan/dtk  rata2=41.3  bad=0
+2026-11-25 19:00:20,463 terkirim=4641  laju=41.3 pesan/dtk  rata2=41.3  bad=0
+2026-11-25 19:00:30,597 terkirim=5041  laju=39.5 pesan/dtk  rata2=41.2  bad=0
+2026-11-25 19:00:40,923 terkirim=5469  laju=41.5 pesan/dtk  rata2=41.2  bad=0
+2026-11-25 19:00:51,278 terkirim=5836  laju=35.4 pesan/dtk  rata2=40.8  bad=0
+2026-11-25 19:01:01,324 terkirim=6251  laju=41.3 pesan/dtk  rata2=40.8  bad=0
+2026-11-25 19:01:11,452 terkirim=6725  laju=46.8 pesan/dtk  rata2=41.2  bad=0
+2026-11-25 19:01:21,649 terkirim=7275  laju=53.9 pesan/dtk  rata2=41.9  bad=0
+2026-11-25 19:01:31,992 terkirim=7756  laju=46.5 pesan/dtk  rata2=42.2  bad=0
+2026-11-25 19:01:41,994 terkirim=8189  laju=43.3 pesan/dtk  rata2=42.2  bad=0
+2026-11-25 19:01:52,192 terkirim=8582  laju=38.5 pesan/dtk  rata2=42.1  bad=0
+2026-11-25 19:02:02,530 terkirim=8976  laju=38.1 pesan/dtk  rata2=41.9  bad=0
+2026-11-25 19:02:12,855 terkirim=9377  laju=38.8 pesan/dtk  rata2=41.7  bad=0
+2026-11-25 19:02:23,158 terkirim=9755  laju=36.7 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:02:33,517 terkirim=10173  laju=40.4 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:02:43,587 terkirim=10630  laju=45.4 pesan/dtk  rata2=41.6  bad=0
+2026-11-25 19:02:53,734 terkirim=11023  laju=38.7 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:03:03,745 terkirim=11465  laju=44.1 pesan/dtk  rata2=41.6  bad=0
+2026-11-25 19:03:13,856 terkirim=11858  laju=38.9 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:03:24,169 terkirim=12343  laju=47.0 pesan/dtk  rata2=41.7  bad=0
+2026-11-25 19:03:29,495 Updated metadata: ClusterMetadata(brokers: 1, topics: 1, coordinators: 0)
+2026-11-25 19:03:34,521 terkirim=12854  laju=49.4 pesan/dtk  rata2=42.0  bad=0
+2026-11-25 19:03:44,766 terkirim=13238  laju=37.5 pesan/dtk  rata2=41.8  bad=0
+2026-11-25 19:03:54,956 terkirim=13567  laju=32.3 pesan/dtk  rata2=41.5  bad=0
+2026-11-25 19:04:05,464 terkirim=13881  laju=29.9 pesan/dtk  rata2=41.1  bad=0
+2026-11-25 19:04:15,855 terkirim=14192  laju=29.9 pesan/dtk  rata2=40.8  bad=0
+2026-11-25 19:04:26,012 terkirim=14465  laju=26.9 pesan/dtk  rata2=40.4  bad=0
+2026-11-25 19:04:36,016 terkirim=14755  laju=29.0 pesan/dtk  rata2=40.1  bad=0
+2026-11-25 19:04:46,288 terkirim=15012  laju=25.0 pesan/dtk  rata2=39.7  bad=0
+2026-11-25 19:04:56,292 terkirim=15317  laju=30.5 pesan/dtk  rata2=39.5  bad=0
+2026-11-25 19:05:06,418 terkirim=15591  laju=27.1 pesan/dtk  rata2=39.1  bad=0
+2026-11-25 19:05:16,615 terkirim=15837  laju=24.1 pesan/dtk  rata2=38.8  bad=0
+2026-11-25 19:05:26,617 terkirim=16126  laju=28.9 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:05:36,622 terkirim=16505  laju=37.9 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:05:46,760 terkirim=16893  laju=38.3 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:05:56,850 terkirim=17323  laju=42.6 pesan/dtk  rata2=38.6  bad=0
+2026-11-25 19:06:07,373 terkirim=17684  laju=34.3 pesan/dtk  rata2=38.5  bad=0
+2026-11-25 19:06:17,535 terkirim=17963  laju=27.5 pesan/dtk  rata2=38.3  bad=0
+2026-11-25 19:06:27,718 terkirim=18291  laju=32.2 pesan/dtk  rata2=38.1  bad=0
+2026-11-25 19:06:38,387 terkirim=18569  laju=26.1 pesan/dtk  rata2=37.9  bad=0
+2026-11-25 19:06:48,670 terkirim=18893  laju=31.5 pesan/dtk  rata2=37.7  bad=0
+2026-11-25 19:06:58,671 terkirim=19184  laju=29.1 pesan/dtk  rata2=37.6  bad=0
+2026-11-25 19:07:08,902 terkirim=19436  laju=24.6 pesan/dtk  rata2=37.3  bad=0
+2026-11-25 19:07:18,903 terkirim=19673  laju=23.7 pesan/dtk  rata2=37.1  bad=0
+2026-11-25 19:07:29,362 terkirim=19936  laju=25.1 pesan/dtk  rata2=36.8  bad=0
+2026-11-25 19:07:39,761 terkirim=20153  laju=20.9 pesan/dtk  rata2=36.5  bad=0
+2026-11-25 19:07:49,764 terkirim=20422  laju=26.9 pesan/dtk  rata2=36.4  bad=0
+2026-11-25 19:07:59,882 terkirim=20648  laju=22.3 pesan/dtk  rata2=36.1  bad=0
+2026-11-25 19:08:10,624 terkirim=20910  laju=24.4 pesan/dtk  rata2=35.9  bad=0
+2026-11-25 19:08:20,960 terkirim=21185  laju=26.6 pesan/dtk  rata2=35.7  bad=0
+2026-11-25 19:08:28,306 <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 4294967.0 secs timeout.
+2026-11-25 19:08:28,307 <KafkaTCPTransport [192.168.100.244:9092<-58545]>: Closing transport
+2026-11-25 19:08:28,307 <KafkaConnection node_id=1 broker_version=(4, 3) (disconnected)>: Connection closed
+2026-11-25 19:08:28,307 Stopping metadata refresh loop
+2026-11-25 19:08:28,308 SELESAI: 21337 pesan / 600 dtk = 35.6 pesan/dtk, reconnect=0
